@@ -1,0 +1,10 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}}
+\tracinglostchars=3
+\begin{document}
+\tikz\node[text width=3cm]{一段需要自动换行的中文说明文字……};
+\end{document}

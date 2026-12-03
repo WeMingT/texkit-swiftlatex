@@ -1,0 +1,11 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\let\SavedEA=\expandafter\newcommand\HoldEA{\expandafter}\ifdefined\expandafter\fi\ifx\expandafter\relax\fi\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}\setCJKmainfont{Noto Sans CJK JP}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}}
+\tracinglostchars=3
+\begin{document}
+\ifx\SavedEA\expandafter\typeout{SAVED-EA=YES}\else\typeout{SAVED-EA=NO}\fi\tikz\node{中};
+\end{document}

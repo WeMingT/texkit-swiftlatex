@@ -1,0 +1,60 @@
+{
+	"engineVersion": "xetex-cjk-v1",
+	"fingerprint": "2fc4a63fc032efc419571b732216dd8f22b620debdcd88bfb3d860b06600944a",
+	"coreFingerprint": "c02bd902278033b5b4f976f4845bf2eaa9b45351e4541cd1c507d9508cffbad6",
+	"baseUrl": "https://github.com/WeMingT/texkit-swiftlatex/releases/download/cjk-v1/",
+	"assets": [
+		{
+			"name": "xetex.worker.js",
+			"role": "worker",
+			"sha256": "47165204e76b755ff6b7907a71dbab7a8cadab32a2004b1fa3739faf63b74972",
+			"bytes": 118463
+		},
+		{
+			"name": "xetex.wasm",
+			"role": "wasm",
+			"sha256": "24f1f145468ee95b099cf70b621bb5715c5c9ac98eea8f4d052b80e4c62b7c14",
+			"bytes": 4156561
+		},
+		{
+			"name": "xelatex.fmt.gz",
+			"role": "fmt",
+			"sha256": "fc7fd49ef46d4ffdecba3049bc57ac78f3a3351701bee87496927ab4d94f468a",
+			"bytes": 3905274
+		},
+		{
+			"name": "texfiles-xetex.tar.gz",
+			"role": "texfiles",
+			"sha256": "4229f3c1684f5f4778ac1972aa528ba8ef9be1d9f898553973d9acd3eda295df",
+			"bytes": 3361741
+		},
+		{
+			"name": "fonts-zh-hans.tar.gz",
+			"role": "fonts",
+			"language": "zh-Hans",
+			"sha256": "2800c04118f8d730142be8e7303a69b4b2f1804f1aeb3d931f0ee39db9fad62a",
+			"bytes": 5773943
+		},
+		{
+			"name": "fonts-zh-hant.tar.gz",
+			"role": "fonts",
+			"language": "zh-Hant",
+			"sha256": "2a16a290ba0bda0964b694110264ed560b9a4eb5a6c9ca8277b928b7850e3cdc",
+			"bytes": 11205677
+		},
+		{
+			"name": "fonts-ja.tar.gz",
+			"role": "fonts",
+			"language": "ja",
+			"sha256": "180b497bb721ee45febb5ff135a08fe015581b9517a5989ed1ebf2465ecb0d43",
+			"bytes": 6038068
+		},
+		{
+			"name": "fonts-ko.tar.gz",
+			"role": "fonts",
+			"language": "ko",
+			"sha256": "9c5ef732b33bf35e29c52e34e39a9e3968a57858f6eea0353576a1125c65cfa6",
+			"bytes": 6072833
+		}
+	]
+}

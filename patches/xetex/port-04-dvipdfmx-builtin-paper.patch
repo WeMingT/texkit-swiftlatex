@@ -1,0 +1,18 @@
+Reason: libpaper is GPL-2.0-only and cannot be combined with AGPL-3.0.
+Use dvipdfm-x's built-in paper table in WebAssembly instead. Native builds
+retain their configured paper implementation.
+
+diff --git a/texk/dvipdfm-x/dpxconf.h b/texk/dvipdfm-x/dpxconf.h
+--- a/texk/dvipdfm-x/dpxconf.h
++++ b/texk/dvipdfm-x/dpxconf.h
+@@ -44,6 +44,10 @@ extern struct _dpx_conf {
+   } file;
+ } dpx_conf;
+ 
++#if defined(HAVE_LIBPAPER) && defined(__EMSCRIPTEN__)
++#undef HAVE_LIBPAPER
++#endif
++
+ #ifdef  HAVE_LIBPAPER
+ #include <paper.h>
+ #else

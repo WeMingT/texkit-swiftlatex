@@ -1,0 +1,11 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}\newCJKfontfamily\FA{Noto Sans CJK JP}\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}\newCJKfontfamily\FB{NotoSansCJKjp-Bold}\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}\newCJKfontfamily\FC{Noto Sans CJK JP-Bold}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}}
+\tracinglostchars=3
+\begin{document}
+\tikz\node{{\FA 甲}{\FB 乙}{\FC 丙}};
+\end{document}

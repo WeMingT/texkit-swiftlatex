@@ -1,0 +1,42 @@
+% alt: 通信系统的物理模型框图：发端依次经过信源、信源编码、加密、信道编码进入信道，收端依次经过信道解码、解密、信源解码到达信宿；加密与解密分别受加密密钥和解密密钥控制，信道受干扰源影响且输出端存在窃听者
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+\begin{document}
+\begin{tikzpicture}[
+    >=Stealth,
+    box/.style={draw, rectangle, minimum width=1.1cm, minimum height=0.8cm, align=center, font=\small},
+    node distance=0.6cm and 0.65cm
+]
+    % 主干节点
+    \node[box] (src) {信源};
+    \node[box, right=of src] (senc) {信源\\编码};
+    \node[box, right=of senc] (enc) {加密};
+    \node[box, right=of enc] (cenc) {信道\\编码};
+    \node[box, right=of cenc] (ch) {信道};
+    \node[box, right=of ch] (cdec) {信道\\解码};
+    \node[box, right=of cdec] (dec) {解密};
+    \node[box, right=of dec] (sdec) {信源\\解码};
+    \node[box, right=of sdec] (dst) {信宿};
+
+    % 下方支路节点
+    \node[box, below=0.8cm of enc] (ekey) {加密\\密钥};
+    \node[box, below=0.8cm of ch] (noise) {干扰源};
+    \node[box, below=0.8cm of dec] (dkey) {解密\\密钥};
+
+    % 主干箭头
+    \draw[->] (src) -- node[above] {$u$} (senc);
+    \draw[->] (senc) -- node[above] {$x$} (enc);
+    \draw[->] (enc) -- node[above] {$y$} (cenc);
+    \draw[->] (cenc) -- node[above] {$z$} (ch);
+    \draw[->] (ch) -- coordinate[midway] (tap) node[above] {$z'$} (cdec);
+    \draw[->] (cdec) -- node[above] {$y'$} (dec);
+    \draw[->] (dec) -- node[above] {$x'$} (sdec);
+    \draw[->] (sdec) -- node[above] {$v$} (dst);
+
+    % 支路箭头
+    \draw[->] (ekey) -- node[right] {$k$} (enc);
+    \draw[->] (noise) -- (ch);
+    \draw[->] (tap) -- ++(0,-0.6cm) node[below, font=\small] {窃听者};
+    \draw[->] (dkey) -- node[right] {$k$} (dec);
+\end{tikzpicture}
+\end{document}

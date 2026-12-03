@@ -224,6 +224,11 @@ with patch('pathlib.Path.home', return_value=Path('/root')):
                 self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
                 self.assertIn("cannot", result.stdout)
 
+    def test_unknown_declaration_with_valid_inline_fails(self):
+        source = "binaryDecode('" + self.encoded(b"\0asm\x01\0\0\0") + "');"
+        result = self.scan(self.js(source + 'const wasmBinaryFile="unknown.wasm";'))
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

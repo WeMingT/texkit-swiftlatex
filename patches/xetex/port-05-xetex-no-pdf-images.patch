@@ -1,0 +1,37 @@
+Subject: [PATCH] Disable PDF images in the WebAssembly build
+
+The WebAssembly build does not link pplib because its upstream sources
+have no explicit license declaration. XeTeXpdffile continues to report
+"Unable to load picture or PDF file" for PDF images. Native builds retain
+their original PDF image support.
+
+diff --git a/texk/web2c/xetexdir/pdfimage.cpp b/texk/web2c/xetexdir/pdfimage.cpp
+--- a/texk/web2c/xetexdir/pdfimage.cpp
++++ b/texk/web2c/xetexdir/pdfimage.cpp
+@@ -35,6 +35,20 @@
+ #include "XeTeX_ext.h"
+ 
+ #include "pdfimage.h"
++
++#ifdef __EMSCRIPTEN__
++int
++pdf_get_rect(char*, int, int, realrect*)
++{
++    return -1;
++}
++
++int
++pdf_count_pages(char*)
++{
++    return 0;
++}
++#else
+ 
+ /* 
+  * From TeX Live 2021, we use pplib by Pawe\l Jackowski instead of
+@@ -159,3 +173,5 @@
+ 
+ 	return pages;
+ }
++
++#endif /* __EMSCRIPTEN__ */

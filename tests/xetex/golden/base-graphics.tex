@@ -1,0 +1,11 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shadows,patterns,decorations.pathmorphing,fadings}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}}
+\tracinglostchars=3
+\begin{document}
+\begin{tikzpicture}\node[draw,drop shadow,fill=blue!20]{中文};\fill[pattern=north east lines,opacity=.5](1,0)rectangle(2,1);\draw[decorate,decoration=zigzag](0,-1)--(2,-1);\fill[red,path fading=east](3,0)rectangle(4,1);\end{tikzpicture}
+\end{document}

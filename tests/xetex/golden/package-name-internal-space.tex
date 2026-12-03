@@ -1,0 +1,11 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\usepackage{font spec}\IfPackageLoadedTF{fontspec}{\typeout{PACKAGE-LOADED=YES}}{\typeout{PACKAGE-LOADED=NO}}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}}
+\tracinglostchars=3
+\begin{document}
+\tikz\node{Hello};
+\end{document}

@@ -1,5 +1,5 @@
 # Tier-0 static guard: script syntax, privacy shapes, language policy.
-# Zero secrets, zero permissions — nothing to leak and nothing to abuse.
+# Read-only checkout permissions.
 name: static-guard
 on:
   push:
@@ -18,10 +18,10 @@ jobs:
           for f in scripts/*.sh tests/*.sh; do bash -n "$f"; done
           sh -n scripts/pack-closure.sh
       - name: Python syntax
-        run: python3 -m py_compile scripts/*.py
+        run: python3 -m py_compile scripts/*.py tests/xetex/*.py tests/build/*.py
       - name: JS syntax
         run: |
-          for f in scripts/*.mjs scripts/*.js tests/*.mjs; do
+          for f in scripts/*.mjs scripts/*.js tests/*.mjs worker/*.js tests/xetex/*.mjs; do
             node --check "$f"
           done
       - name: Privacy gate

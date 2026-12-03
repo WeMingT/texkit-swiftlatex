@@ -1,0 +1,11 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}\xeCJKDeclareSubCJKBlock{Hangul}{"AC00->"D7A3}\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}\setCJKmainfont{Noto Sans CJK SC}[Hangul={[Scale=1.2]{Noto Sans CJK KR}},Scale=1.2]
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}}
+\tracinglostchars=3
+\begin{document}
+\setbox0=\hbox{한}\typeout{W-HANGUL=\the\wd0}\tikz\node{한};
+\end{document}

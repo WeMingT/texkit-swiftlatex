@@ -1,0 +1,13 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\xeCJKDeclareSubCJKBlock{TexkitHangul}{"3130->"318F,"AC00->"D7A3,"FFA0->"FFDC}
+\xeCJKDeclareSubCJKBlock{TexkitHangulJamo}{"1100->"11FF,"A960->"A97F,"D7B0->"D7FF}
+\XeTeXinterchartoks\XeTeXcharclass"1100 \XeTeXcharclass"1100 = {}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}[TexkitHangul=Noto Sans CJK KR,TexkitHangulJamo=Noto Sans CJK KR]}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}[TexkitHangul=Noto Sans CJK KR,TexkitHangulJamo=Noto Sans CJK KR]}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}[TexkitHangul=Noto Sans CJK KR,TexkitHangulJamo=Noto Sans CJK KR]}
+\tracinglostchars=3
+\begin{document}
+\global\tracingoutput=1\global\showboxbreadth=100\global\showboxdepth=100\tikz\node{\hbox to 30pt{中한한中}};
+\end{document}

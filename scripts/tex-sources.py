@@ -2,13 +2,19 @@
 """Fetch, stage and verify the complete frozen TeX source distribution."""
 import argparse
 import hashlib
+import http.client
 import io
 import json
 import os
 from pathlib import Path, PurePosixPath
 import re
+import ssl
+import stat
 import subprocess
 import tarfile
+import tempfile
+import time
+import urllib.error
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -75,25 +81,83 @@ def archive_records(policy, db):
     return sorted(result, key=lambda r: r["path"])
 
 
-def fetch():
+def check_download_path(target, destination):
+    if target.parent != destination or not re.fullmatch(r'[A-Za-z0-9_.+-]+\.tar\.xz', target.name):
+        raise ValueError('source download is outside its fixed directory')
+    for path in (target, *target.parents):
+        if path.is_symlink():
+            raise ValueError('symbolic link in source download path')
+        if path != target and path.exists() and not path.is_dir():
+            raise ValueError('source download parent is not a directory')
+    if target.exists() and not stat.S_ISREG(target.lstat().st_mode):
+        raise ValueError('source download is not a regular file')
+
+
+def fetch(repair_downloads=False):
+    started = time.monotonic()
     policy, _, db = configuration()
     destination = ROOT / "src/tex-sources"
+    records = archive_records(policy, db)
+    names = {PurePosixPath(record['path']).name for record in records}
+    for name in names:
+        check_download_path(destination / name, destination)
+    if repair_downloads:
+        for path in destination.glob('*.tar.xz'):
+            check_download_path(path, destination)
+            if path.name not in names:
+                raise ValueError('source download is outside the pinned inventory')
     destination.mkdir(parents=True, exist_ok=True)
-    for record in archive_records(policy, db):
+    verified, downloaded = 0, 0
+    for record in records:
         name = PurePosixPath(record["path"]).name
         target = destination / name
         if target.exists():
-            verify_blob(target.read_bytes(), record)
-            print("Verified existing archive: " + name, flush=True)
-            continue
+            try:
+                verify_blob(target.read_bytes(), record)
+            except ValueError:
+                if not repair_downloads:
+                    raise
+                print('Repairing restored archive: ' + name, flush=True)
+            else:
+                print("Verified existing archive: " + name, flush=True)
+                verified += 1
+                continue
         print("Fetching archive: " + name, flush=True)
         request = urllib.request.Request(ARCHIVE_URL + name, headers={"User-Agent": "TeX-source-distribution/1"})
-        with urllib.request.urlopen(request, timeout=60) as response:
-            data = response.read()
+        for attempt in range(1, 6):
+            try:
+                with urllib.request.urlopen(request, timeout=60) as response:
+                    data = response.read()
+            except (urllib.error.URLError, http.client.HTTPException,
+                    ConnectionError, TimeoutError, ssl.SSLError) as error:
+                if isinstance(error, urllib.error.HTTPError) and not (
+                        error.code == 429 or 500 <= error.code < 600):
+                    raise
+                if attempt == 5:
+                    raise
+                delay = (5, 15, 30, 60)[attempt - 1]
+                print(f"Retrying archive: {name} (attempt {attempt}/5 failed: "
+                      f"{type(error).__name__}; next in {delay}s)", flush=True)
+                time.sleep(delay)
+            else:
+                break
         verify_blob(data, record)
-        with target.open("xb") as output:
-            output.write(data)
+        check_download_path(target, destination)
+        temporary = None
+        try:
+            with tempfile.NamedTemporaryFile(dir=destination, prefix='.download-', delete=False) as output:
+                temporary = Path(output.name)
+                output.write(data)
+                output.flush()
+                os.fsync(output.fileno())
+            verify_blob(temporary.read_bytes(), record)
+            os.replace(temporary, target)
+        finally:
+            if temporary is not None:
+                temporary.unlink(missing_ok=True)
+        downloaded += 1
     print("All frozen TeX archives verified", flush=True)
+    print(f'Download verification: {verified} existing, {downloaded} fetched; {time.monotonic()-started:.3f}s', flush=True)
 
 
 def format_records(policy, tl, meta):
@@ -220,9 +284,12 @@ def main():
     parser.add_argument("command", choices=["fetch", "stage", "check", "identity"])
     parser.add_argument("archive", nargs="?", type=Path, default=ROOT / "build/engine-v2/tex-sources.tar.gz")
     parser.add_argument("--expect", type=Path)
+    parser.add_argument("--repair-downloads", action="store_true")
     args = parser.parse_args()
+    if args.repair_downloads and args.command != 'fetch':
+        parser.error('--repair-downloads is only supported for fetch')
     if args.command == "fetch":
-        fetch()
+        fetch(repair_downloads=args.repair_downloads)
     elif args.command == "stage":
         stage()
     elif args.command == "check":

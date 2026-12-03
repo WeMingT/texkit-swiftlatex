@@ -1,0 +1,9 @@
+{
+  "fonts/map/pdftex/updmap/pdftex.map": {
+    "sha256": "77f9f786789230937bcd0b0cf960d43dc315561d886c68a8912e18295b743a9c",
+    "transform": "trim-font-map-v1"
+  },
+  "fonts/map/dvipdfmx/updmap/kanjix.map": {
+    "sha256": "9e2e31a97a856022025b29ab8458653b86359f1d1dbe59ba9323ab116ff7b8a7"
+  }
+}

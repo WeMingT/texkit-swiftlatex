@@ -1,0 +1,18 @@
+Reason: Emscripten 6.0.8 diagnoses unused generic functor templates under
+-Wunused. For Emscripten builds only, keep that diagnostic visible as a
+warning; the amalgamated HarfBuzz source intentionally leaves such templates
+unused. Native builds and all other diagnostics retain upstream severity.
+
+diff --git a/libs/harfbuzz/harfbuzz-src/src/hb.hh b/libs/harfbuzz/harfbuzz-src/src/hb.hh
+--- a/libs/harfbuzz/harfbuzz-src/src/hb.hh
++++ b/libs/harfbuzz/harfbuzz-src/src/hb.hh
+@@ -91,6 +91,9 @@
+ #pragma GCC diagnostic error   "-Wtautological-overlap-compare"
+ #pragma GCC diagnostic error   "-Wunneeded-internal-declaration"
+ #pragma GCC diagnostic error   "-Wunused"
++#if defined(__EMSCRIPTEN__)
++#pragma GCC diagnostic warning "-Wunused-template"
++#endif
+ #pragma GCC diagnostic error   "-Wunused-local-typedefs"
+ #pragma GCC diagnostic error   "-Wunused-value"
+ #pragma GCC diagnostic error   "-Wunused-variable"

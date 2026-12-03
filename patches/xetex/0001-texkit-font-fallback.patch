@@ -1,0 +1,274 @@
+# Opt-in fallback for missing native fonts; preserve NFSS weight and canonical reuse.
+diff --git a/texk/web2c/xetexdir/XeTeX_ext.c b/texk/web2c/xetexdir/XeTeX_ext.c
+index 9a182e0d..46eb3fa0 100644
+--- a/texk/web2c/xetexdir/XeTeX_ext.c
++++ b/texk/web2c/xetexdir/XeTeX_ext.c
+@@ -1144,6 +1144,91 @@ splitFontName(char* name, char** var, char** feat, char** end, int* index)
+         *var = *feat;
+ }
+ 
++/* Native-font fallback is opt-in; TFM requests keep their original behavior. */
++static char* texkit_cs = NULL;
++static char* texkit_request = NULL;
++
++void
++texkitfontcs(integer cs)
++{
++    free(texkit_cs);
++    texkit_cs = gettexstring(cs);
++}
++
++void
++texkitfontcontext(integer cs, integer area, integer name, integer ext)
++{
++    char* a = gettexstring(area);
++    char* n = gettexstring(name);
++    char* e = gettexstring(ext);
++    texkitfontcs(cs);
++    free(texkit_request);
++    texkit_request = xmalloc(strlen(a) + strlen(n) + strlen(e) + 1);
++    strcpy(texkit_request, a);
++    strcat(texkit_request, n);
++    strcat(texkit_request, e);
++    free(a); free(n); free(e);
++}
++
++void
++texkitfonttrace(integer size, integer reuse, integer face)
++{
++    const char* trace = getenv("TEXKIT_FONT_FALLBACK_TRACE");
++    if (getenv("TEXKIT_FONT_FALLBACK") != NULL && trace != NULL && strcmp(trace, "1") == 0) {
++        char* actual = gettexstring(face);
++        fprintf(stderr, "texkit-font-fallback-trace: cs=\"%s\" request=\"%s\" size=%d reuse=%s face=\"%s\"\n",
++            texkit_cs ? texkit_cs : "", texkit_request ? texkit_request : "",
++            (int)size, reuse == 1 ? "load-native" : reuse == 2 ? "font-cmd" : "none", actual);
++        free(actual);
++    }
++}
++
++static int
++texkitbold(const char* name, const char* style)
++{
++    /* Parse NFSS from the right: encoding/family/series/shape/size. */
++    if (texkit_cs != NULL) {
++        const char* slash[4];
++        const char* p = texkit_cs + strlen(texkit_cs);
++        int i;
++        for (i = 0; i < 4; ++i) {
++            while (p > texkit_cs && p[-1] != '/') --p;
++            if (p == texkit_cs) break;
++            slash[i] = --p;
++        }
++        if (i == 4 && slash[3] > texkit_cs && slash[2] + 1 < slash[1]) {
++            for (p = slash[2] + 1; p < slash[1]; ++p)
++                if (*p == 'b') return 1;
++            return 0;
++        }
++    }
++    if (style != NULL && *style != 0) {
++        const char* p = style;
++        while (*p) {
++            const char* end;
++            while (*p == '/') ++p;
++            end = strchr(p, '/');
++            if (end == NULL) end = p + strlen(p);
++            if ((end - p == 1 && *p == 'B') ||
++                (end - p == 2 && p[0] == 'B' && p[1] == 'I')) return 1;
++            p = end;
++        }
++        return 0;
++    }
++    {
++        const char* keywords[] = { "bold", "heavy", "black", "semibold", "demi" };
++        char* lower = xstrdup(name);
++        char* p;
++        unsigned int i;
++        int bold = 0;
++        for (p = lower; *p; ++p) *p = tolower((unsigned char)*p);
++        for (i = 0; i < sizeof(keywords) / sizeof(keywords[0]); ++i)
++            if (strstr(lower, keywords[i]) != NULL) bold = 1;
++        free(lower);
++        return bold;
++    }
++}
++
+ void*
+ findnativefont(unsigned char* uname, integer scaled_size)
+     /* scaled_size here is in TeX points, or is a negative integer for 'scaled' */
+@@ -1159,6 +1244,12 @@ findnativefont(unsigned char* uname, integer scaled_size)
+     PlatformFontRef fontRef;
+     XeTeXFont font = NULL;
+     int index = 0;
++    const char* fallback = getenv("TEXKIT_FONT_FALLBACK");
++    char* request = xstrdup(name);
++    int missing = 0;
++
++    free(texkit_request);
++    texkit_request = xstrdup(name);
+ 
+     loadedfontmapping = NULL;
+     loadedfontflags = 0;
+@@ -1188,6 +1279,7 @@ findnativefont(unsigned char* uname, integer scaled_size)
+             path = kpse_find_file(nameString + 1, kpse_truetype_format, 0);
+         if (path == NULL)
+             path = kpse_find_file(nameString + 1, kpse_type1_format, 0);
++        missing = path == NULL;
+         if (path != NULL) {
+             if (scaled_size < 0) {
+                 font = createFontFromFile(path, index, 655360L);
+@@ -1229,6 +1321,7 @@ findnativefont(unsigned char* uname, integer scaled_size)
+         }
+     } else {
+         fontRef = findFontByName(nameString, varString, Fix2D(scaled_size));
++        missing = fontRef == 0;
+ 
+         if (fontRef != 0) {
+             /* update nameoffile to the full name of the font, for error messages during font loading */
+@@ -1295,6 +1388,48 @@ findnativefont(unsigned char* uname, integer scaled_size)
+         }
+     }
+ 
++    if (missing && fallback != NULL && *fallback != 0 &&
++            (quotedfilename || nameString[0] == '[')) {
++        const char* path = fallback;
++        const char* heavy = getenv("TEXKIT_FONT_FALLBACK_BOLD");
++        if (texkitbold(nameString, varString) && heavy != NULL && *heavy != 0)
++            path = heavy;
++        if (scaled_size < 0) {
++            font = createFontFromFile(path, 0, 655360L);
++            if (font != NULL) {
++                Fixed dsize = D2Fix(getDesignSize(font));
++                scaled_size = scaled_size == -1000 ? dsize : zxnoverd(dsize, -scaled_size, 1000);
++                deleteFont(font);
++            }
++        }
++        font = createFontFromFile(path, 0, scaled_size);
++        if (font != NULL) {
++            loadedfontdesignsize = D2Fix(getDesignSize(font));
++            setReqEngine(0);
++            rval = loadOTfont(0, font, scaled_size, featString);
++            if (rval == NULL) deleteFont(font);
++            else {
++                /* Canonicalize before either reuse path can compare font names. */
++                namelength = strlen(path) + 2;
++                if (varString != NULL && *varString != 0) namelength += strlen(varString) + 1;
++                if (featString != NULL && *featString != 0) namelength += strlen(featString) + 1;
++                free(nameoffile);
++                nameoffile = xmalloc(namelength + 2);
++                sprintf((char*)nameoffile, " [%s]", path);
++                if (varString != NULL && *varString != 0) {
++                    strcat((char*)nameoffile, "/");
++                    strcat((char*)nameoffile, varString);
++                }
++                if (featString != NULL && *featString != 0) {
++                    strcat((char*)nameoffile, ":");
++                    strcat((char*)nameoffile, featString);
++                }
++                fprintf(stderr, "texkit-font-fallback: \"%s\" -> \"%s\"\n", request, path);
++            }
++        }
++    }
++    free(request);
++
+     if (varString != NULL)
+         free(varString);
+ 
+diff --git a/texk/web2c/xetexdir/XeTeX_ext.h b/texk/web2c/xetexdir/XeTeX_ext.h
+index 29c06ab6..029d7ac4 100644
+--- a/texk/web2c/xetexdir/XeTeX_ext.h
++++ b/texk/web2c/xetexdir/XeTeX_ext.h
+@@ -202,6 +202,9 @@ extern "C" {
+     void printutf8str(const unsigned char* str, int len);
+     void printchars(const unsigned short* str, int len);
+     void* findnativefont(unsigned char* name, integer scaled_size);
++    void texkitfontcs(integer cs);
++    void texkitfontcontext(integer cs, integer area, integer name, integer ext);
++    void texkitfonttrace(integer size, integer reuse, integer face);
+     void releasefontengine(void* engine, int type_flag);
+     int readCommonFeatures(const char* feat, const char* end, float* extend, float* slant, float* embolden, float* letterspace, uint32_t* rgbValue);
+ 
+diff --git a/texk/web2c/xetexdir/xetex.ch b/texk/web2c/xetexdir/xetex.ch
+index 2cea3f60..6cf15bda 100644
+--- a/texk/web2c/xetexdir/xetex.ch
++++ b/texk/web2c/xetexdir/xetex.ch
+@@ -606,6 +606,31 @@ if list_ptr(p)=null then begin
+     end;
+ @z
+ 
++@x
++  font_engine:=find_native_font(name_of_file + 1, s);
++@y
++  if u>=hash_base then texkit_font_cs(text(u));
++  font_engine:=find_native_font(name_of_file + 1, s);
++@z
++
++@x
++      load_native_font:=f;
++      goto done;
++@y
++      load_native_font:=f;
++      texkit_font_trace(font_size[f], 1, font_name[f]);
++      goto done;
++@z
++
++@x
++  load_native_font:=font_ptr;
++done:
++@y
++  load_native_font:=font_ptr;
++  texkit_font_trace(font_size[font_ptr], 0, font_name[font_ptr]);
++done:
++@z
++
+ @x [43.943] l.18348 - bigtrie: Larger hyphenation tries.
+ @!trie_used:array[ASCII_code] of trie_opcode;
+ @y
+@@ -632,6 +657,34 @@ else begin n:=cur_chr; get_r_token; p:=cur_cs; define(p,relax,256);
+ else begin n:=cur_chr; get_r_token; p:=cur_cs; define(p,relax,too_big_usv);
+ @z
+ 
++@x
++@!old_setting:0..max_selector; {holds |selector| setting}
++@y
++@!old_setting:0..max_selector; {holds |selector| setting}
++@!texkit_reused:boolean;
++@z
++
++@x
++@<Scan the font size specification@>;
++@<If this font has already been loaded, set |f| to the internal
++@y
++@<Scan the font size specification@>;
++texkit_font_context(t,cur_area,cur_name,cur_ext);
++texkit_reused:=true;
++@<If this font has already been loaded, set |f| to the internal
++@z
++
++@x
++f:=read_font_info(u,cur_name,cur_area,s);
++common_ending: define(u,set_font,f); eqtb[font_id_base+f]:=eqtb[u]; font_id_text(f):=t;
++@y
++texkit_reused:=false;
++f:=read_font_info(u,cur_name,cur_area,s);
++common_ending: if texkit_reused and is_native_font(f) then
++  texkit_font_trace(font_size[f], 2, font_name[f]);
++define(u,set_font,f); eqtb[font_id_base+f]:=eqtb[u]; font_id_text(f):=t;
++@z
++
+ @x [49.1275] l.23441 - Same stuff as for \input, this time for \openin.
+ var c:0..1; {1 for \.{\\openin}, 0 for \.{\\closein}}
+ @!n:0..15; {stream number}
+diff --git a/texk/web2c/xetexdir/xetex.defines b/texk/web2c/xetexdir/xetex.defines
+index c695896a..21018798 100644
+--- a/texk/web2c/xetexdir/xetex.defines
++++ b/texk/web2c/xetexdir/xetex.defines
+@@ -45,6 +45,9 @@ authorization from the copyright holders.
+ @define procedure setjustifiednativeglyphs();
+ @define procedure setnativeglyphmetrics();
+ @define function findnativefont();
++@define procedure texkitfontcs();
++@define procedure texkitfontcontext();
++@define procedure texkitfonttrace();
+ @define procedure releasefontengine();
+ @define function sizeof();
+ @define function makefontdef();

@@ -1,0 +1,13 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}\xeCJKsetwidth *{。}
+{2em}\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}\xeCJKDeclareSubCJKBlock *{TexkitTest}
+{"4E00->"4E00}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}}
+\tracinglostchars=3
+\begin{document}
+\%\tikz\node{\setbox0=\hbox{。}\typeout{W-PERIOD=\the\wd0}\setbox0=\vbox{\hsize=30pt\noindent 中。中。中。\par}\typeout{H-PERIOD=\the\ht0}中};
+\end{document}

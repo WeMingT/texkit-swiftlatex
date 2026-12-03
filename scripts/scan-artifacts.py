@@ -80,9 +80,18 @@ def js_string(text, start):
     raise ValueError("truncated inline wasm string")
 
 
-def embedded_wasm(raw):
+def embedded_wasm(raw, require_inline=True):
     text = raw.decode("utf-8")
     payloads = []
+    for match in re.finditer(r"\bwasmBinaryFile\s*=(?!=)", text):
+        start = match.end()
+        while start < len(text) and text[start].isspace():
+            start += 1
+        if text[start:].startswith("locateFile(wasmBinaryFile)"):
+            continue
+        literal, _ = js_string(text, start)
+        if not re.fullmatch(r"data:application/(?:octet-stream|wasm);base64,[A-Za-z0-9+/]+={0,2}", literal):
+            raise ValueError("unknown or empty wasm declaration")
     for match in re.finditer(r"\bbinaryDecode\s*\(", text):
         if re.search(r"\bfunction\s*$", text[:match.start()]):
             continue
@@ -106,7 +115,7 @@ def embedded_wasm(raw):
             payloads.append(base64.b64decode(encoded, validate=True))
         except binascii.Error as error:
             raise ValueError("invalid base64 inline wasm") from error
-    if not payloads:
+    if not payloads and require_inline:
         raise ValueError("cannot identify supported inline wasm payload")
     for payload in payloads:
         if not payload.startswith(b"\0asm\x01\0\0\0"):
@@ -114,7 +123,7 @@ def embedded_wasm(raw):
     return payloads
 
 
-def scan(path, needles):
+def scan(path, needles, external_wasm=None):
     failures = []
 
     def bytes_at(data, location):
@@ -142,8 +151,24 @@ def scan(path, needles):
 
     raw = path.read_bytes()
     bytes_at(raw, "raw")
+    if external_wasm is not None and path.suffix != ".js":
+        raise ValueError("external wasm must be paired with JavaScript")
     if path.suffix == ".js":
-        for index, wasm in enumerate(embedded_wasm(raw)):
+        if external_wasm is not None:
+            text = raw.decode("utf-8")
+            loaders = re.findall(r'function findWasmBinary\(\)\{[^{}]*\}', text)
+            if loaders != ['function findWasmBinary(){return locateFile("xetex.wasm")}']:
+                raise ValueError("external wasm loader declaration does not match")
+            if external_wasm.name != "xetex.wasm":
+                raise ValueError("external wasm filename does not match")
+            payload = external_wasm.read_bytes()
+            if not payload.startswith(b"\0asm\x01\0\0\0"):
+                raise ValueError("external wasm header is invalid")
+            bytes_at(payload, "paired external wasm")
+            payloads = embedded_wasm(raw, require_inline=False)
+        else:
+            payloads = embedded_wasm(raw)
+        for index, wasm in enumerate(payloads):
             bytes_at(wasm, f"decoded wasm {index}")
     data = raw
     if path.name.endswith(".gz"):
@@ -179,13 +204,19 @@ def scan(path, needles):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--needle", action="append", default=[])
+    parser.add_argument("--external-wasm", nargs=2, action="append", default=[], type=Path)
     parser.add_argument("files", nargs="+", type=Path)
     args = parser.parse_args()
     needles = identity_needles(args.needle)
+    scanned = [p.resolve() for p in args.files]
+    external = {js.resolve(): wasm for js, wasm in args.external_wasm}
+    if (len(external) != len(args.external_wasm)
+            or any(scanned.count(js) != 1 for js in external)):
+        parser.error("external wasm requires a unique scanned JS path")
     failures = []
     for path in args.files:
         try:
-            failures.extend(scan(path, needles))
+            failures.extend(scan(path, needles, external.get(path.resolve())))
         except (OSError, EOFError, ValueError, tarfile.TarError, lzma.LZMAError) as error:
             failures.append(f"{path}: cannot scan artifact: {error}")
     for failure in failures:

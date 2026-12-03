@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    "missing-glyph",
+    "missing-glyph-outside",
+    "ctex-default-fontset",
+    "zh-hant",
+    "guard-expandafter-three-prefix-control",
+    "guard-expandafter-inner",
+    "defaults-familydefault-tt-missing",
+    "hangul-jamo-nfc-nfd",
+    "body-direct-config",
+    "body-usepackage",
+    "unsupported-condition-across",
+    "unsupported-begin-document-in-condition",
+    "unsupported-text-before-config",
+    "unsupported-text-then-false-config",
+    "unsupported-command-after-config",
+    "unsupported-crossline-newcommand",
+    "unsupported-crossline-tikzstyle",
+    "sig-xecjk-leading-and-trailing",
+    "core-53-cancel",
+    "core-60-unsupported-clickable",
+    "core-61-unsupported-graphdrawing",
+    "core-62-unsupported-externalize",
+    "core-70-limit-ref",
+    "core-71-limit-legend-ref",
+    "core-72-limit-two-pages",
+    "core-73-limit-t1-cmdh",
+    "core-font-matrix-nfss.generated"
+  ]
+}

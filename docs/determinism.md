@@ -344,6 +344,33 @@ unmodified where the author's needs header sanitization). The gate's
 expected digest follows from that one swapped member plus the
 deterministic pack.
 
+## CJK add-on assets
+
+Verified 2026-11-09. The XeTeX CJK add-on was built from the same source
+revision in two independent checkouts mounted at `/src/texkit-swiftlatex`
+and `/work/pathcheck/texkit`. Both complete builds and validation suites
+passed. All eight assets and `cjk-manifest.json` were byte-identical between
+the two checkout paths.
+
+| Asset | Bytes | SHA-256 |
+|---|---:|---|
+| `xetex.worker.js` | 118463 | `47165204e76b755ff6b7907a71dbab7a8cadab32a2004b1fa3739faf63b74972` |
+| `xetex.wasm` | 4156561 | `24f1f145468ee95b099cf70b621bb5715c5c9ac98eea8f4d052b80e4c62b7c14` |
+| `xelatex.fmt.gz` | 3905150 | `ee7d25f1986393173c5ebb2453a3ebf35776881871ba3d0518ab02ca8af0d2f0` |
+| `texfiles-xetex.tar.gz` | 3811756 | `3e2d8ce1ad590a90d4974917b45dbc3c5b1d1490b29a79d371f271ffabc21dbe` |
+| `fonts-zh-hans.tar.gz` | 5773943 | `2800c04118f8d730142be8e7303a69b4b2f1804f1aeb3d931f0ee39db9fad62a` |
+| `fonts-zh-hant.tar.gz` | 11205677 | `2a16a290ba0bda0964b694110264ed560b9a4eb5a6c9ca8277b928b7850e3cdc` |
+| `fonts-ja.tar.gz` | 6038068 | `180b497bb721ee45febb5ff135a08fe015581b9517a5989ed1ebf2465ecb0d43` |
+| `fonts-ko.tar.gz` | 6072833 | `9c5ef732b33bf35e29c52e34e39a9e3968a57858f6eea0353576a1125c65cfa6` |
+
+CJK fingerprint: `89cbd7f70ff34b92a1cfa2e725336c4fab01c9a59a72be5fb10083cc453dc025`.
+
+Core fingerprint: `b853f8c70b4197ee83f86946497b1d4f9cbf7dce583c83e043fbcab0950ba519`.
+
+The builder uses these pinned base images:
+
+- TeX Live: `texlive/texlive@sha256:f25ee2dcd00f58198f918064f4a1c8562410b33e84155bd55b02b419d73d9391`.
+- Emscripten SDK: `emscripten/emsdk@sha256:8714ed3a9fb585e662c931259a996bac36a57a8dd34b81e8277436fd77364475`.
 ## Engine v2 assets
 
 The synchronous worker embeds wasm without Asyncify. The format preloads
@@ -467,3 +494,142 @@ endfloat, Latin Modern and mhchem to carry their required license, file list
 or explanatory material. Offline coverage verifies all 354 format inputs and
 163 official archive SHA-512 values, as well as all 44 documented docstrip
 inputs, 156 source references and 128 distinct source members.
+
+## CJK engine-v2 compatibility — 2026-11-19
+
+This verification supersedes the asset and compatibility identities in the
+2026-11-09 CJK add-on record above. Two independent checkouts of the same
+source completed the full offline build and validation suite with distinct
+checkout paths and empty Emscripten caches. The pinned base images are
+unchanged. Both runs rebuilt the engine, font subsets, format and closure.
+
+| Checkout | Complete build (s) | Complete validation (s) | Result |
+|---|---:|---:|---|
+| First | 5351.330 | 6628.914 | Passed |
+| Second | 5843.139 | 7071.982 | Passed |
+
+All eight assets, the generated manifest, raw and compressed format, eight
+OTF files, closure list, core path table, license snapshot and committed
+release manifest were compared directly: 23 files were byte-identical.
+The four font archives are included among the eight assets. Closure files
+regenerated without a tracked difference in either checkout.
+
+| Asset | Bytes | SHA-256 |
+|---|---:|---|
+| `xetex.worker.js` | 118,463 | `47165204e76b755ff6b7907a71dbab7a8cadab32a2004b1fa3739faf63b74972` |
+| `xetex.wasm` | 4,156,561 | `24f1f145468ee95b099cf70b621bb5715c5c9ac98eea8f4d052b80e4c62b7c14` |
+| `xelatex.fmt.gz` | 3,905,274 | `fc7fd49ef46d4ffdecba3049bc57ac78f3a3351701bee87496927ab4d94f468a` |
+| `texfiles-xetex.tar.gz` | 3,361,741 | `4229f3c1684f5f4778ac1972aa528ba8ef9be1d9f898553973d9acd3eda295df` |
+| `fonts-zh-hans.tar.gz` | 5,773,943 | `2800c04118f8d730142be8e7303a69b4b2f1804f1aeb3d931f0ee39db9fad62a` |
+| `fonts-zh-hant.tar.gz` | 11,205,677 | `2a16a290ba0bda0964b694110264ed560b9a4eb5a6c9ca8277b928b7850e3cdc` |
+| `fonts-ja.tar.gz` | 6,038,068 | `180b497bb721ee45febb5ff135a08fe015581b9517a5989ed1ebf2465ecb0d43` |
+| `fonts-ko.tar.gz` | 6,072,833 | `9c5ef732b33bf35e29c52e34e39a9e3968a57858f6eea0353576a1125c65cfa6` |
+
+CJK fingerprint: `2fc4a63fc032efc419571b732216dd8f22b620debdcd88bfb3d860b06600944a`.
+Manifest SHA-256: `5b25d14b7030e7007f3324a72ef6464af2d8437e5f600d8734f3cd4caed625cc`.
+Core fingerprint: `c02bd902278033b5b4f976f4845bf2eaa9b45351e4541cd1c507d9508cffbad6`.
+The required engine-v2 manifest SHA-256 is
+`00419da810523c749a82dc0665e8750b898969779a3ae7b14e6e583ef2850b30`.
+The four core assets remain 45,991,727 B, below the 50 MiB limit.
+
+The core contains 1,416 ordinary files totaling 29,471,614 uncompressed
+bytes. Every file has one unique destination in
+`closure/xetex-core-paths.tsv`, with no omissions or overrides. The delta
+contains 204 runtime files totaling 8,584,137 uncompressed bytes, plus the
+81,891-byte path table. Its packed identity appears above. The generated
+PDF font map has 403 rows and 23,817 bytes, SHA-256
+`ffa08380d3f0e65b41bb42565897c19846b3f352cab378aa77bb6f654cc27c52`;
+it is byte-identical to the core map and does not enter the delta.
+
+The format preloads no packages or TikZ libraries. It inlines
+`closure/fmt-font-redirect.tex` exactly once before the dump, routing T1
+and TS1 Computer Modern text families to Latin Modern. The raw format is
+5,946,585 B, SHA-256 `55a4b4d4a334f9531690cdaf29ff94e1f33d9b7185d254b6df7c42d865a6ae99`. Both format builds and their
+gzip outputs agree in each checkout. All 250 recorded format inputs were
+checked; 247 stock files were verified against the frozen TeX Live sources,
+and all 163 existing official package archives retained their identities.
+
+Each complete run passed both 210-case closure matrices and the 210-case
+session and worker matrices: 188 supported successes, four declared
+limitations with successful output, and 18 expected TeX errors. The 192
+successful PDF/SVG pairs agreed between session and worker and between
+checkout paths. The earlier 174 cases remain covered; all 157 successful
+pairs with unchanged source match the preceding CJK output. The three
+changed inputs are the tikzlings example and the Palatino and general font
+matrices.
+Native execution and comparison each passed all 84 applicable cases.
+
+The declared core failures remain failures, including missing `cancel.sty`.
+The complete TeX Live installation can compile that reference case; its
+native result is informational because the runtime closure omits the
+package. Reference resolution, legend references, multiple pages and T1
+Computer Modern substitution retain their declared limitation checks.
+
+Both runs passed all 21 worker protocol checks, session A lifecycle checks,
+font visibility and fallback checks, glyph and Jamo checks, stream cleanup,
+stack restoration, and recovery after reaching the 268,435,456-byte linear
+memory cap. Session B retained all 50 samples and passed all checks in these
+runs; only its existing `lc-50-runs` performance check is exempt.
+
+| 50-run series | Maximum reset (ms) | Maximum linear bytes | RSS50 minus RSS5 (B) |
+|---|---:|---:|---:|
+| First Session A | 13.676771 | 247,070,720 | 356,352 |
+| First Worker | 14.373014 | 233,766,912 | 131,072 |
+| Second Session A | 14.569606 | 247,070,720 | 1,048,576 |
+| Second Worker | 18.021805 | 233,766,912 | 393,216 |
+
+Every reset in these A and worker 50-run series stayed below 100 ms.
+RSS growth stayed below
+8,388,608 B, and the final five group medians did not strictly increase.
+All sampled streams returned to baseline and reusable applet stack pointers
+matched their initialization values. Worker measurements use explicit GC
+and `maxYoungGenerationSizeMb: 8`; RSS covers the entire Node process,
+including its host and worker. This is a measurement condition. Production
+runtime memory and young-generation budgets require separate verification.
+
+The base group is 11,542,039 B with
+9,429,481 B remaining below 20 MiB. Language archive
+headroom below 16 MiB is zh-Hans 11,003,273 B, zh-Hant 5,571,539 B, ja 10,739,148 B, ko 10,704,383 B.
+Strict artifact scans passed for both checkout paths, including paired
+JS/wasm, inline converter wasm, raw/compressed format and all archives.
+Scanner rejection controls, core identity and mapping controls, the exact
+font whitelist, license self-tests and the 204-path/60-package license
+check all passed. No unsupported-engine directory or extra font was added.
+
+These checks can be reproduced with `scripts/build-cjk.sh all` and
+`scripts/check-cjk.sh`. Their JSON evidence is generated under
+`build/cjk/closure-record-full-map`, `build/cjk/closure-record`,
+`build/xetex/matrix-out`, `build/cjk/matrix-worker`,
+`build/xetex/native-out`, `build/xetex/lifecycle-out` and
+`build/cjk/worker-tests`. These measurements describe the verification
+performed on 2026-11-19. The current release validation protocol follows.
+
+## CJK release validation
+
+Before release, freeze the source commit and validate it in three stages:
+
+1. Run `scripts/run-ci-topology.py` against that commit and
+   `.github/workflows/cjk-build.yml`. The engine, assets and gates jobs each
+   use a fresh checkout and build directory. Pass only the artifacts declared
+   by the workflow between jobs, verify their members and hashes, and run
+   every build and gate step. This complete local run uses no build or matrix
+   output cache. The gates job verifies and reuses the assets job's closure
+   derivation, including its inputs and generated outputs.
+2. Run `scripts/check-path-variant.py` against the same commit, using the
+   successful topology run as its reference. Build in a fresh checkout under
+   a mount path of different length. Rebuild the engine, fonts, format,
+   worker and archives from the committed closure. Compare all eight assets,
+   `cjk-manifest.json`, and the engine JavaScript and WebAssembly byte for
+   byte with the topology outputs. This stage does not run the case matrix.
+3. Build and run the complete gate set independently in CI at the same
+   source commit. Download its eight assets and manifest, verify the artifact
+   digest, and compare every file byte for byte with the committed manifest
+   and the local topology outputs. CI also verifies that container-written
+   files return to the checkout owner and remain writable by the runner.
+   Restored download caches must pass their original checksums; source
+   checkouts, build outputs and matrix results are not restored from caches.
+
+Release validation requires all three stages to pass. The existing asset
+size, privacy, licensing, runtime and determinism gates remain mandatory.
+Development stamp hits, matrix cache hits and diagnostic replays do not
+replace these stages.

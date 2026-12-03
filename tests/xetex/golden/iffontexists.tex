@@ -1,0 +1,10 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}}
+\tracinglostchars=3
+\begin{document}
+\IfFontExistsTF{Nonexistent Font XYZ}{\typeout{EXISTS-MISSING=YES}}{\typeout{EXISTS-MISSING=NO}}\IfFontExistsTF{Noto Sans CJK SC}{\typeout{EXISTS-BUILTIN=YES}}{\typeout{EXISTS-BUILTIN=NO}}\tikz\node{Hello};
+\end{document}

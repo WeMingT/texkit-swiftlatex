@@ -1,0 +1,4220 @@
+{
+  "schemaVersion": 1,
+  "originalCoreCases": [
+    {
+      "id": "core-14-circuitikz-basic",
+      "path": "tests/corpus/14-circuitikz-basic.tex",
+      "sourceSha256": "fa443a1a9bcc939160e6bd0b1e692cceb41dd4bc4530644d0659687ad4781d79",
+      "currentSourceSha256": "fa443a1a9bcc939160e6bd0b1e692cceb41dd4bc4530644d0659687ad4781d79"
+    },
+    {
+      "id": "core-15-circuitikz-siunitx",
+      "path": "tests/corpus/15-circuitikz-siunitx.tex",
+      "sourceSha256": "ed3bc2a86cde9146f4ca7de77a039313d35b0e303d5917da360681889260cc18",
+      "currentSourceSha256": "ed3bc2a86cde9146f4ca7de77a039313d35b0e303d5917da360681889260cc18"
+    },
+    {
+      "id": "core-16-chemfig",
+      "path": "tests/corpus/16-chemfig.tex",
+      "sourceSha256": "289549e0851bfda0f4626c90979eeddf3016dbae462c7d5e43d5fe137d039062",
+      "currentSourceSha256": "289549e0851bfda0f4626c90979eeddf3016dbae462c7d5e43d5fe137d039062"
+    },
+    {
+      "id": "core-17-tikz-cd",
+      "path": "tests/corpus/17-tikz-cd.tex",
+      "sourceSha256": "a37fe9ad31bf9db874aaac59a52876629bf2627a78e14d85c6cff07f49248998",
+      "currentSourceSha256": "a37fe9ad31bf9db874aaac59a52876629bf2627a78e14d85c6cff07f49248998"
+    },
+    {
+      "id": "core-18-tikz-3dplot",
+      "path": "tests/corpus/18-tikz-3dplot.tex",
+      "sourceSha256": "bcd8aa619eeb3d012cb02415ba7a7b4d805e77bb53a1751bac7d5b4386fca523",
+      "currentSourceSha256": "bcd8aa619eeb3d012cb02415ba7a7b4d805e77bb53a1751bac7d5b4386fca523"
+    },
+    {
+      "id": "core-19-tikz-feynhand",
+      "path": "tests/corpus/19-tikz-feynhand.tex",
+      "sourceSha256": "470faa7329796c0811b6915f291cfd0d351e288a7f3c9f3a5b84cbb0085dbbbf",
+      "currentSourceSha256": "470faa7329796c0811b6915f291cfd0d351e288a7f3c9f3a5b84cbb0085dbbbf"
+    },
+    {
+      "id": "core-20-quantikz",
+      "path": "tests/corpus/20-quantikz.tex",
+      "sourceSha256": "ce109be4896d697fd7cfde87f3fa62a6295f83444dd1fe21b68a3a5243d7b4fc",
+      "currentSourceSha256": "ce109be4896d697fd7cfde87f3fa62a6295f83444dd1fe21b68a3a5243d7b4fc"
+    },
+    {
+      "id": "core-21-tkz-euclide",
+      "path": "tests/corpus/21-tkz-euclide.tex",
+      "sourceSha256": "75869cdcf43998eadb75995a41f9347916d14dbb03b1833b7a3b370ff70af4f5",
+      "currentSourceSha256": "75869cdcf43998eadb75995a41f9347916d14dbb03b1833b7a3b370ff70af4f5"
+    },
+    {
+      "id": "core-22-tkz-fct",
+      "path": "tests/corpus/22-tkz-fct.tex",
+      "sourceSha256": "f597f2db71f74bd5987ad354d97a5d02b361913d1b26e6f096da22c15ce2af2f",
+      "currentSourceSha256": "f597f2db71f74bd5987ad354d97a5d02b361913d1b26e6f096da22c15ce2af2f"
+    },
+    {
+      "id": "core-23-tkz-tab",
+      "path": "tests/corpus/23-tkz-tab.tex",
+      "sourceSha256": "fc9c840de297231378cfb7ecbbc3bbdde1cebea60a8aa69f4be8ecf01d25e367",
+      "currentSourceSha256": "fc9c840de297231378cfb7ecbbc3bbdde1cebea60a8aa69f4be8ecf01d25e367"
+    },
+    {
+      "id": "core-24-tikzlings",
+      "path": "tests/corpus/24-tikzlings.tex",
+      "sourceSha256": "574b1478fb7496a6ed9ae724a8546e747892350e32ea4d95c84049bd43ecc62a",
+      "currentSourceSha256": "99eb8d0694b344c54f75b39d89dab96495358b94fbb1babb2ca589971c7482fe",
+      "sourceChangeReason": "The corpus loads the full tikzlings package and adds a bear beside the original penguin."
+    },
+    {
+      "id": "core-25-fonts-five",
+      "path": "tests/corpus/25-fonts-five.tex",
+      "sourceSha256": "dd9e4c5b117a29bf89556ab108e1cefd77f5f834eb4e9c5e67a2aad191dd93b9",
+      "currentSourceSha256": "dd9e4c5b117a29bf89556ab108e1cefd77f5f834eb4e9c5e67a2aad191dd93b9"
+    },
+    {
+      "id": "core-26-pgfplots-libs",
+      "path": "tests/corpus/26-pgfplots-libs.tex",
+      "sourceSha256": "bfb1015e76b9acc7d64ec15b2a57746e1b20310725afe52b8c016d9214b5cc70",
+      "currentSourceSha256": "bfb1015e76b9acc7d64ec15b2a57746e1b20310725afe52b8c016d9214b5cc70"
+    },
+    {
+      "id": "core-27-tier-a-spotcheck",
+      "path": "tests/corpus/27-tier-a-spotcheck.tex",
+      "sourceSha256": "88e9e5e143c135f785752d23da25985cb25905137566a9360b9ff27a8d09b8f2",
+      "currentSourceSha256": "88e9e5e143c135f785752d23da25985cb25905137566a9360b9ff27a8d09b8f2"
+    },
+    {
+      "id": "core-28-catcode-parity",
+      "path": "tests/corpus/28-catcode-parity.tex",
+      "sourceSha256": "874ea50902d0f8012a2330251db0b05eaef0b312f38280aab5ac456876f7e4b5",
+      "currentSourceSha256": "874ea50902d0f8012a2330251db0b05eaef0b312f38280aab5ac456876f7e4b5"
+    },
+    {
+      "id": "core-28-option-clash",
+      "path": "tests/corpus/28-option-clash.tex",
+      "sourceSha256": "4b287bfea1a8946835e7a1c58fd105b59fe68b7009ea4f38d3accbd1b16a4da2",
+      "currentSourceSha256": "4b287bfea1a8946835e7a1c58fd105b59fe68b7009ea4f38d3accbd1b16a4da2"
+    },
+    {
+      "id": "core-29-bfseries-tabular",
+      "path": "tests/corpus/29-bfseries-tabular.tex",
+      "sourceSha256": "8249dba921c156bf9c68696c00d33adf747d96cd58ba3f52da7583c35f8a0cff",
+      "currentSourceSha256": "8249dba921c156bf9c68696c00d33adf747d96cd58ba3f52da7583c35f8a0cff"
+    },
+    {
+      "id": "core-font-matrix-palatino.generated",
+      "path": "tests/corpus/font-matrix-palatino.generated.tex",
+      "sourceSha256": "7389fdf4eac0231570146348a5702b3d969e4c0ca30ed8ac6990323f829ea827",
+      "currentSourceSha256": "87705a1e4f3aec5aa61775b83deb3377b18027a0cf853b0c676eee8d39c0a6a7",
+      "sourceChangeReason": "The generated matrix removes amssymb and exercises mathpazo blackboard bold at every size."
+    },
+    {
+      "id": "core-font-matrix.generated",
+      "path": "tests/corpus/font-matrix.generated.tex",
+      "sourceSha256": "130503bbdad396b2407452311944ce7626145dd032f60c40e12544657d0d6229",
+      "currentSourceSha256": "4c12bb0f7f39ca6fd5790059d235448282c2bd73fae5f75a1f4cfbf745eaa433",
+      "sourceChangeReason": "The generator retains spaces for unsupported glyphs instead of deleting those sample positions."
+    },
+    {
+      "id": "core-01-baseline",
+      "path": "tests/spike-corpus/01-baseline.tex",
+      "sourceSha256": "81e19f948e78ff5956032e168fd7d6ce00f19a7a2eea557d6c91ced1aad3d5e5",
+      "currentSourceSha256": "81e19f948e78ff5956032e168fd7d6ce00f19a7a2eea557d6c91ced1aad3d5e5"
+    },
+    {
+      "id": "core-02-arrows-meta",
+      "path": "tests/spike-corpus/02-arrows-meta.tex",
+      "sourceSha256": "e835ae0b3124c28347f93b4c714b72127f3200f200f24827f6e552a13104aa60",
+      "currentSourceSha256": "e835ae0b3124c28347f93b4c714b72127f3200f200f24827f6e552a13104aa60"
+    },
+    {
+      "id": "core-03-positioning",
+      "path": "tests/spike-corpus/03-positioning.tex",
+      "sourceSha256": "b01a9aa4235f028c54964eb473fecc00ca5bd1d9c815b7134595482fbc3534db",
+      "currentSourceSha256": "b01a9aa4235f028c54964eb473fecc00ca5bd1d9c815b7134595482fbc3534db"
+    },
+    {
+      "id": "core-04-calc",
+      "path": "tests/spike-corpus/04-calc.tex",
+      "sourceSha256": "f51cd568c5c124340b165738434677eb712ddb20b23f0c287bd0d182d4327be5",
+      "currentSourceSha256": "f51cd568c5c124340b165738434677eb712ddb20b23f0c287bd0d182d4327be5"
+    },
+    {
+      "id": "core-05-patterns",
+      "path": "tests/spike-corpus/05-patterns.tex",
+      "sourceSha256": "e3db3f78ea45685746fe4c0f82c72bc19771535e406d840d78133e580e951c1e",
+      "currentSourceSha256": "e3db3f78ea45685746fe4c0f82c72bc19771535e406d840d78133e580e951c1e"
+    },
+    {
+      "id": "core-06-shapes-geometric",
+      "path": "tests/spike-corpus/06-shapes-geometric.tex",
+      "sourceSha256": "ad5a4b87d5d1e17e305238c8d12a0f204430b4ec0fcd96267b7d8d8d446a32c6",
+      "currentSourceSha256": "ad5a4b87d5d1e17e305238c8d12a0f204430b4ec0fcd96267b7d8d8d446a32c6"
+    },
+    {
+      "id": "core-07-decorations-pathmorphing",
+      "path": "tests/spike-corpus/07-decorations-pathmorphing.tex",
+      "sourceSha256": "e71863b36ccbbd58ba66bc81b4845ee6935050146ccdaba7d3d7daba4c99e7a5",
+      "currentSourceSha256": "e71863b36ccbbd58ba66bc81b4845ee6935050146ccdaba7d3d7daba4c99e7a5"
+    },
+    {
+      "id": "core-08-matrix",
+      "path": "tests/spike-corpus/08-matrix.tex",
+      "sourceSha256": "e7c4541edf019e27c0b790e7e5b0e1780670135f5f3f20255ecea604aaf645aa",
+      "currentSourceSha256": "e7c4541edf019e27c0b790e7e5b0e1780670135f5f3f20255ecea604aaf645aa"
+    },
+    {
+      "id": "core-09-amsmath",
+      "path": "tests/spike-corpus/09-amsmath.tex",
+      "sourceSha256": "25b84375af087288d6f2fa163ce7ccbc3ed1e083ac33bd4d14c6985862eb2718",
+      "currentSourceSha256": "25b84375af087288d6f2fa163ce7ccbc3ed1e083ac33bd4d14c6985862eb2718"
+    },
+    {
+      "id": "core-10-pgfplots",
+      "path": "tests/spike-corpus/10-pgfplots.tex",
+      "sourceSha256": "e6abe127fa72ab577eb0da13264c6d8a63296d399ebaacead6dbe0190ab64ede",
+      "currentSourceSha256": "e6abe127fa72ab577eb0da13264c6d8a63296d399ebaacead6dbe0190ab64ede"
+    },
+    {
+      "id": "core-11-mathpazo",
+      "path": "tests/spike-corpus/11-mathpazo.tex",
+      "sourceSha256": "461260e4d28af0111d296cb9cb445ac2adda7d00c885d5dcf6cbfd5b8044b0f9",
+      "currentSourceSha256": "461260e4d28af0111d296cb9cb445ac2adda7d00c885d5dcf6cbfd5b8044b0f9"
+    },
+    {
+      "id": "core-12-xcolor",
+      "path": "tests/spike-corpus/12-xcolor.tex",
+      "sourceSha256": "0778c0a0a95f96a2d7ce3184a244f7e693d67bcd0c99925e0af457abc9481728",
+      "currentSourceSha256": "0778c0a0a95f96a2d7ce3184a244f7e693d67bcd0c99925e0af457abc9481728"
+    },
+    {
+      "id": "core-13-foreach",
+      "path": "tests/spike-corpus/13-foreach.tex",
+      "sourceSha256": "b7f7b8427e799649f4695b9ef31ca0bdfe3327f1823236813b3f7ff925b68284",
+      "currentSourceSha256": "b7f7b8427e799649f4695b9ef31ca0bdfe3327f1823236813b3f7ff925b68284"
+    }
+  ],
+  "cjkCases": [
+    {
+      "id": "base-zh",
+      "sourceSha256": "15a6f206722c97622b5a99b3c089da1dbfa459669ff7329d31748b1d9c7c6516",
+      "documentSha256": "d6e3e69b525579e722fae2ad765bfd01b935be809f5944b6d089089d2db952b2"
+    },
+    {
+      "id": "base-bold",
+      "sourceSha256": "f423fc0f6908beae18e091eb0776c7c5ebd1830979898b7e72ba1822d2742093",
+      "documentSha256": "bbca8d6cddbcd032cd2c25af839d91963834b665dfd5f6f82d909449fa504c82"
+    },
+    {
+      "id": "appendix-a",
+      "sourceSha256": "3649922bea766fa2b0cbf3bc8712087053185a95cb4e4bf47cc781ca118fa931",
+      "documentSha256": "6e69238f2b63a3b7f646361763cdc143d510927288854deceeb55217f8d8ca28"
+    },
+    {
+      "id": "hangul-zero-config",
+      "sourceSha256": "9c7d89eca02c824e162feeb17ce97bf0b5c0c99907b61490bd95bf987584c0aa",
+      "documentSha256": "a7a1d4b6bdbcf09cc70a4ae4e2fa52720ad4d7febac99fc5a29d1763e58d69ac"
+    },
+    {
+      "id": "missing-glyph",
+      "sourceSha256": "a526cdff42f64584512ffcf4040846f2f43f60c718d59ec4121230c13d34c54d",
+      "documentSha256": "00f415052501a8dc448f96dd7db72fa3c668123ccd89db78203c9625fa40f6f8"
+    },
+    {
+      "id": "missing-glyph-outside",
+      "sourceSha256": "22bcd9eefa270ab33098aa95c1c16c3b9a90bd69bcf8e4ccef5b1e3d022814e0",
+      "documentSha256": "64f036998acb868cc4e7195536df3cbd5e1b5279d0790cf3884aed07eb420b9d"
+    },
+    {
+      "id": "stray-semicolon",
+      "sourceSha256": "a158c4d4bdd550d458f4388334059f7a5be48e7a24abc22596a5241238d14a69",
+      "documentSha256": "34c1a82362074544b5b7ec17c8e72b61e6dc1e6098154ee4a276cd0a5bf192ef"
+    },
+    {
+      "id": "icu-family-lookup",
+      "sourceSha256": "970ffcbca8f2cb8dc15162c1110dd01e90acbbf94d71f3192d54c0a70f52c5a1",
+      "documentSha256": "5836aacf2371dd43c1cd25c6eeec92e49a7ff32dda6d8497f64a02ee147ef577"
+    },
+    {
+      "id": "icu-name-table",
+      "sourceSha256": "b856e8bbd8565bd9dc831aac82502d464d22d89b4cec7c1775ddf4f4f489f729",
+      "documentSha256": "b90c53e917ff26506a7e2148e59249d06738df57f83110253ce0081f19f9ce12"
+    },
+    {
+      "id": "multiline-text-width",
+      "sourceSha256": "78145559fdbcfc59e650158b4e67fdbdfe6bc1dbce6461326525a5d60775f0bc",
+      "documentSha256": "6307a0bf127a508851c96a4f592b4149c6aeed794b246aada2fd3619dc4b9fcc"
+    },
+    {
+      "id": "ctex-default-fontset",
+      "sourceSha256": "cdc765282d382f4376656545acf8557095c1305f2f1e26d658416bbc4472405b",
+      "documentSha256": "8571323ed0065910e7fde9d4c6adf37b2b0df68601a524dde376ffa0c572dcc5"
+    },
+    {
+      "id": "base-ko",
+      "sourceSha256": "87c3dbe3eb87cd51a14280d3a683c1374c6e5c6b264557d689419706a96bfc89",
+      "documentSha256": "45f710da853a6b6cff346e6a9669de4c6b9da9b2b04ae696c3775b1f12dcec28"
+    },
+    {
+      "id": "base-ja",
+      "sourceSha256": "15294b4ae0945f738e72303062963bbc0591def5b7f262ca34e954ec7a3d1b45",
+      "documentSha256": "444ec3ae4010f8143ee57aa97b6de57714bf99dc35d43d39b6353249cd54c8b7"
+    },
+    {
+      "id": "base-mix",
+      "sourceSha256": "70489e1bc843b781dd760ef9bde35ecbef52a37aef173cc22199e018c868a7f6",
+      "documentSha256": "3070c90a729c9582773eed1edbdafe589e56b01f98b628250c78fddb07d78716"
+    },
+    {
+      "id": "base-pgfplots",
+      "sourceSha256": "28eac7ab69117e9f67d9e24074c4851e0044ea6035574c9a090f5ec5135b1dce",
+      "documentSha256": "9a64d8c018ee3ec5efa4e692d6bcb16e9e868bc4fb4bed885a8964a25e1797ed"
+    },
+    {
+      "id": "base-graphics",
+      "sourceSha256": "a8d3aed0d55e2cb69b81079fc141ed0273ce3de5d36043a05dc5d5f9ce517f83",
+      "documentSha256": "bf90aff981ebecb1767d019d32cff6985cf234c9ec710c8067244763feacdaea"
+    },
+    {
+      "id": "base-unicode-math",
+      "sourceSha256": "31ed09a5d9d1eac9e123244ef420d77aa336e4aa3243b82ee229e1016f76fe1a",
+      "documentSha256": "cd6e13c5d69d7e34b984abb565a0ea55bd4093b4383916f4fc9acb07c96fe821"
+    },
+    {
+      "id": "zh-hant",
+      "sourceSha256": "98961efd4ca4ff29c53e9bc84665f12257924fbe5e018f767e99ad6a99863694",
+      "documentSha256": "f66210218e47b94f1a8c71fbd9997de06110f2a13569c96395022601ea45e9c2"
+    },
+    {
+      "id": "ko-outside-ksx1001",
+      "sourceSha256": "a2ec989b40edd271d56d851478a3495523ca0ead6061ca3c9959e53831ef3e04",
+      "documentSha256": "0ff5fc2629fd04f54a05ab0751938b22e67e9f329f7bc98ac9e8c90f9a216c9a"
+    },
+    {
+      "id": "guard-setcjk-without-load",
+      "sourceSha256": "be46c8261a86a8e99868f3e4e972af0ddae6b393d906cd207e29580117252fd2",
+      "documentSha256": "0dd36cdd91a70e71d0e1a179d51c121f72ef153a76d5b0d50a33ff459213f2b8"
+    },
+    {
+      "id": "guard-fontspec-no-math",
+      "sourceSha256": "99083b79a541785e8f7faa847c9e698f10fe2d4485b613ca90a0fb6705399688",
+      "documentSha256": "814eafaa23d60eed2820939f195848ca5dd1aa9e759373a7bde24ca47470cd9e"
+    },
+    {
+      "id": "guard-fontspec-macro-options",
+      "sourceSha256": "8d0d55d2bbfb6a8380cb9ba66113922695eb3803ed5d46c8ff67343b6bebe6b7",
+      "documentSha256": "b56621f10ca843ffaecd94bd57402cd438240db1134bb8ac19a875ff6cf43683"
+    },
+    {
+      "id": "guard-require-pass-crossline",
+      "sourceSha256": "9d6d03bf3b55b36467f3378dbd0cc64795934148f900f94e40a471a9b46f190c",
+      "documentSha256": "81931d6188835fecf2731e6a6ad9ad59594648d92589122f2a0a2849ea95ff0c"
+    },
+    {
+      "id": "guard-iffalse-load-then-config",
+      "sourceSha256": "92a619afbacab9fc72b4a4650d8b582480406e563530983bb778faed452da014",
+      "documentSha256": "37a08d93927161a883d9a2da66373a718690bb7395e5e367a116c10894a659a0"
+    },
+    {
+      "id": "guard-first-skipped",
+      "sourceSha256": "79a1b7c8cf20a56edce8c575f578d30e6879ac83ab94a099b76dd69a63d4809d",
+      "documentSha256": "89eae49dfae5f9d41fcaf28085a537ddef66e567cdfa8c8a3780ce7bd6b6076b"
+    },
+    {
+      "id": "guard-let-and-tests",
+      "sourceSha256": "d4f82c7062ea59f43edb2cc4fb56a57c8001e4578cf678b719379853920f638f",
+      "documentSha256": "e2ff6e1c068783ef8d3095a9ed5cf7b4028e8eb9c3fded35c055b1da27ce0ba1"
+    },
+    {
+      "id": "guard-let-comment-boundary",
+      "sourceSha256": "15b52753a68d74d97199c8129280fa0dcf4de9642fbac81e39523fa1d2f68c2d",
+      "documentSha256": "48d2bbf01c256e96fd299c0864b440a50869a488a52f774a70950c54d65d27c8"
+    },
+    {
+      "id": "guard-font-name-comment-join",
+      "sourceSha256": "c5514d7a343f1c48e597caf0224d86f5c0ee7c0a22d6455fc14f992b756bec3e",
+      "documentSha256": "670e918a6bf7309aab9bd2b452411d25c410ff8394ca5850531868fd139cb0ab"
+    },
+    {
+      "id": "font-name-whitespace",
+      "sourceSha256": "ec075a8d33fd92a73658d848918bc8a20f00896f089e7a2e46042355f9c2d6e0",
+      "documentSha256": "04a1074070f5472c07d52430d605c219f23c94d33fbd60ecf4aab35015924854"
+    },
+    {
+      "id": "builtin-name-forms",
+      "sourceSha256": "4e829cf595bc404321d88aa6e0da664519a7f49b8d2250fb70afe52ae3816246",
+      "documentSha256": "c491696fed51efcb5c03f0c10cc18c2cddcb29ba86a8d35c7c215cefcf2ac6b3"
+    },
+    {
+      "id": "builtin-name-positions",
+      "sourceSha256": "3a588a911a20e23ff3bbbd8e8946323b6a24b400549d2164e812b57e850f1700",
+      "documentSha256": "f1e30bd82e15f4dfc623c040d5efc4b2aba3028f77247053de670c88f3d59bf2"
+    },
+    {
+      "id": "package-name-internal-space",
+      "sourceSha256": "500af62c98e1ac24adf24867fd247dd96695971fd4e245fd3db4f72dcb1f07e2",
+      "documentSha256": "6d6e3283c33a402260852054d8184c92cc173e8644b68853cc9ecc5299befbc9"
+    },
+    {
+      "id": "package-name-newline",
+      "sourceSha256": "3819966015e68176149d123bb4fba5d872b46aea8228764c63353256f31a8af5",
+      "documentSha256": "2c525e8b75e0914ef6a7cd77073b2e266a1b0f2ddbff658352bcf1c38120f9de"
+    },
+    {
+      "id": "package-name-list",
+      "sourceSha256": "9400f1bfffe36505cacd6bae2c0450f62d420fb2071b1a9e1f553d965c7bc997",
+      "documentSha256": "6497d4bc229d701cdcc09d7c91e38c3c14948085bd14991a07b98147c037027d"
+    },
+    {
+      "id": "guard-loaded-options-kept",
+      "sourceSha256": "bcbdfc4050f766b2530e911f13da0ca91cbfd89f400e67dc48591818c5648e85",
+      "documentSha256": "6f82abb4b571b44b2322dbf0845121cfeff2900615bc4884651d4f90e8f01a08"
+    },
+    {
+      "id": "guard-expandafter-prefix",
+      "sourceSha256": "797466e6d4492016bc8dd4f465c487fbeea043759a7da65cdd4ae8bad5dfbe50",
+      "documentSha256": "6e1ef59a6b3f14ed7b6dcf3acfe9dd764b403b9d000852e5a3feac4ee186aa2a"
+    },
+    {
+      "id": "guard-expandafter-loaded",
+      "sourceSha256": "2866f0f59c17adbad0f77375496923b8aa34444b81e8392f1bb39a5dfc45b9dc",
+      "documentSha256": "b5a85e85e183a6c8b917d5da08ad738176211b55a1d7db6d44a7b5be321f092c"
+    },
+    {
+      "id": "guard-expandafter-three-prefix-control",
+      "sourceSha256": "f84d7fcbdb53bc109a03eb5204f2d05dba265268d189ee7307ef5085d4143a11",
+      "documentSha256": "dee39bce051db07a78862924769dad79eee15fb2d984c653df65183dad024355"
+    },
+    {
+      "id": "guard-expandafter-three-prefix",
+      "sourceSha256": "9c3ab79b19b3c8477ab26c7773a816b5a9d444276f714b87547acdf13d682cd6",
+      "documentSha256": "c747d73a6565df222c1819c7c3f12850e71531abdb14875320c48e97a71cf0cb"
+    },
+    {
+      "id": "guard-expandafter-crossline",
+      "sourceSha256": "1634b8561bc70c7dcec7f7a8d17d854359dc7a1d155926b65972b7aaf7be43e7",
+      "documentSha256": "37fc6ebc48a64955715bb827d9ca79f8d947163472642c69d3234604de728b12"
+    },
+    {
+      "id": "guard-expandafter-comment",
+      "sourceSha256": "1887a07033f49859e28b54ccfa28935f60b11e1669f9ec54110d43b728785024",
+      "documentSha256": "c6111c6f78a54c1f4b0789a36e728cdb08054a22c43f53764a23b14832e0f5d7"
+    },
+    {
+      "id": "guard-expandafter-post-options",
+      "sourceSha256": "235b8ee2e16ca41d6940db86dabf1f93603a70d4e4c71d034c77ff4c5dbc9d86",
+      "documentSha256": "91ac9f7a2be82bf45b6efd06d34a3e227b32d92cf8b5b3dbbf75b8f08013a09d"
+    },
+    {
+      "id": "guard-expandafter-operands",
+      "sourceSha256": "2d1962f32f8900b8536e99214221fa768844161c6d3f700d5047a3e745307710",
+      "documentSha256": "af7d767eb97b4ef4ee894f8611b0baa66eaa30a53069351c8704e718b0dbf0a4"
+    },
+    {
+      "id": "guard-expandafter-inner",
+      "sourceSha256": "88784d2f0ac45cdafbcb35582f523c17e0872d9994a9ece5a7775b6ff23bf6e3",
+      "documentSha256": "1cc2d258ed5efa8f60c1146716721588fa80c8efb9dc45783a46a93821ae1453"
+    },
+    {
+      "id": "defaults-hidden-load",
+      "sourceSha256": "763d3818611cc33ade9295715deaafe98ad0b7871c3913ba5594df88de332fa1",
+      "documentSha256": "8940ea007d895e49358aa5efaae2c799be4287850ae7c24df0c30a6f5b50f70a"
+    },
+    {
+      "id": "defaults-ctex-fontset-none",
+      "sourceSha256": "2ecc4f038c49bec18128532c6bd6afefe30ee1cdecbfe8a20ac0102ebb767b64",
+      "documentSha256": "c80e596afb43e5dcf7d7411190d422f98f33aafb4a7d69a9efbaf5d0358eb186"
+    },
+    {
+      "id": "defaults-direct-config",
+      "sourceSha256": "72c872aecfd2277836b9ebf7fd03bf9137e2c5b3a2b24fe76c8692f7f954dd2c",
+      "documentSha256": "1fff3ef8a42880463c4a4017581e5ba2d9649cfa4a2cc958d1cf00563a9f277b"
+    },
+    {
+      "id": "defaults-macro-config",
+      "sourceSha256": "89adfc9df278920d85b53398c4784ae606838fec58a69fbf64f4ee28d8b758e6",
+      "documentSha256": "61d92f89ba72127a671d9dd6abd367719c3e1af2ab5517a498bedfda8c29234d"
+    },
+    {
+      "id": "defaults-unexecuted-config",
+      "sourceSha256": "d757641764b31593d9b4a06b80fd3a0974cbb3e1db1192fc5dc6e42bd43f67ac",
+      "documentSha256": "c97c6de1906683b816a703a7f762cf8b0b7ce9644e1d3fc9e4bab4ef2c7075f4"
+    },
+    {
+      "id": "defaults-only-sans",
+      "sourceSha256": "91bbd576dda2148224117180791fc90e7da5ec6174464d3a6c716178fe830cf8",
+      "documentSha256": "c6e418e65e9322e402bcca46b4821b4ea3f031e888e80504f0de404d6bcf83b6"
+    },
+    {
+      "id": "defaults-only-mono",
+      "sourceSha256": "a81e01c55578c867bdb7bb6d9ad8ade8f06be591e7ee6f9793b9a8f46f0ef979",
+      "documentSha256": "c922284edfb41cf0cc3f6d07b9557b3f09d7289603d5a57c500796d92bd87ecc"
+    },
+    {
+      "id": "defaults-all-three",
+      "sourceSha256": "b37945fdec3216022ee83654e4649a9f3aa0863b32b5061ff5714d59f0db804b",
+      "documentSha256": "e7bd3c25ebe76579bb3eed93999d9e88e54a487c193ba8154e99e0dc8931c555"
+    },
+    {
+      "id": "defaults-familydefault-sf",
+      "sourceSha256": "9c8124dc901f28914f57c6825b128925651a90ea1e4d4ad6bb7d70d5e43fee9e",
+      "documentSha256": "e2b13c3a537373127fea28d2cdd7eb74019fbd1f1233ad87c5b12d97f596c026"
+    },
+    {
+      "id": "defaults-familydefault-tt-missing",
+      "sourceSha256": "f19c5f7cf68567e694689faa135181c1f6e860ba0603e649e717dd1cf0cee490",
+      "documentSha256": "3c0e603ce5b13eef5804d871105e6c9cffb4657a984df3b9f7881ed90e4282de"
+    },
+    {
+      "id": "hangul-user-sans-borrows",
+      "sourceSha256": "8b17282ddb721ff9d9a81be1b4fd527d148f82caad6b8ee23f64689cc225b1f7",
+      "documentSha256": "4f024094013d34513c9ce9c49a8aa16fd5bdb7ee5294500113b4756db5f4a462"
+    },
+    {
+      "id": "hangul-user-sans-scale",
+      "sourceSha256": "b4e3cb9465bef04f12ff60dfa84b8da1a71e352289b6ede393654b07952f3eaa",
+      "documentSha256": "6f2c26c0edd28774f0e391591a75bcb6a51abbaf0e7052ab3ad51f1732f437aa"
+    },
+    {
+      "id": "hangul-user-declares-block",
+      "sourceSha256": "3274be0a08040ddae7042b146fcde7b230c66e623ae34372863772441971a7ee",
+      "documentSha256": "d65313aacaa75c6f9c8a7bf1360aea46a333b2ed5b7e1f1411a2f347d3991a7d"
+    },
+    {
+      "id": "hangul-all-user-families",
+      "sourceSha256": "8cbccac089a564af0dabb9dbc78360eb9f2b42286b847b89f96cc89879ac85bc",
+      "documentSha256": "217256ea06a2541beadb13289944584fc8667485b256954e380e16313d664f0d"
+    },
+    {
+      "id": "hangul-jamo-nfc-nfd",
+      "sourceSha256": "83927ec893d8f4b2b42834f6403c2a3f3b02dbc86186b7046bced7221d162edf",
+      "documentSha256": "20af322445c544a9c770b88a0865dfee9cc2bcab33ee2606b5c2407d7677102b"
+    },
+    {
+      "id": "hangul-jamo-split-control",
+      "sourceSha256": "83927ec893d8f4b2b42834f6403c2a3f3b02dbc86186b7046bced7221d162edf",
+      "documentSha256": "3098a168b90f4cf275e03ecc2554733459cb7b0c1c60d19005de40298a9124f9"
+    },
+    {
+      "id": "hangul-bold-syllable",
+      "sourceSha256": "1de7e667cf72fbb95a0919797f3ca3d52fc07935054c73e840b5eef40e932dce",
+      "documentSha256": "cd32b9526af1c626e41fa618838e8bbbbbb6871e0997aefa82ddb12f726c4d93"
+    },
+    {
+      "id": "full-doc-preamble-intact",
+      "sourceSha256": "5253e7d493401e804f4cce710d387e6bc7d0abf04f18098370fd283dbca4166a",
+      "documentSha256": "4f318a1c91fd51c68a59da189f0434ee1669dce5a1b73d3ec3949019b7216341"
+    },
+    {
+      "id": "full-doc-let-operands",
+      "sourceSha256": "1dc07cdfb45cfd330612ec8bce0d285abad286d32880349786d044f59e64e580",
+      "documentSha256": "e2ff6e1c068783ef8d3095a9ed5cf7b4028e8eb9c3fded35c055b1da27ce0ba1"
+    },
+    {
+      "id": "short-preamble-font-macro",
+      "sourceSha256": "1eec62498969d5523392400e8b5b995dca1cb922abdc83d00d6ca30f6b6ebe3b",
+      "documentSha256": "bda46a37ecb59b65d43a1748d269491ee2972e23f7513c6b5a1a75e77bb8db9a"
+    },
+    {
+      "id": "short-sameline-crossline-macro",
+      "sourceSha256": "4c972a6e4baf2dbfdac16d0c8aeb00a57b6de917cfca7c38bd6941ce82b02b63",
+      "documentSha256": "912014d2100a91805b84fc59d2f129c6cf63b6633fe7b0b3309fda670ed5d762"
+    },
+    {
+      "id": "short-resizebox-wrapper",
+      "sourceSha256": "1628351b49f2dffdd4a5cb41d78fe93fbf2d5056f46e6d1dcdf51fd354222b03",
+      "documentSha256": "efe8cce23a0e974d4ac14c7aee959601875b3a71c594dea49ac74755249e4ae9"
+    },
+    {
+      "id": "short-uncalled-multiline-macro",
+      "sourceSha256": "3f80319f0757eb1a348d943a36bdf532c8016045d1ce4418542202f6af0c8ad7",
+      "documentSha256": "67cac1145551e492b0afb9812d5c0042de0736e90b0316825abffa1037d9df45"
+    },
+    {
+      "id": "short-sameline-config-tikz",
+      "sourceSha256": "0e023b35756e611acf07beba9a2941238d02b26f0e7676b5ba56355086845a2f",
+      "documentSha256": "0dd36cdd91a70e71d0e1a179d51c121f72ef153a76d5b0d50a33ff459213f2b8"
+    },
+    {
+      "id": "short-sameline-config-begin",
+      "sourceSha256": "8c014f8cff8d3a2eab67ed3c3ae3fa76668d7528b52dc3f0bd5b00830e39864a",
+      "documentSha256": "4f2886da4c784a996c0c9bfa5f1b39a5bf6c97510840f5e2ed4b0c63c517c918"
+    },
+    {
+      "id": "short-sameline-config-wrapper",
+      "sourceSha256": "a57f2629d7e01c8f1477a7ed69ce3679c8baf6d6c416297be969283e7ee673b0",
+      "documentSha256": "df8246b5be4bf3fe37d0637b8301e29a185fda64387a212a9de95d57a80d7c26"
+    },
+    {
+      "id": "short-tikzset-then-config",
+      "sourceSha256": "fc645f20fa9a32cd1849dbcd772f0ce0c2a3eaa6ea4da492b23e9cb8a6538d86",
+      "documentSha256": "1d0255d20603c388a7c8429ba8167145c0cb88f05fcf95de2477524f8d2b6ad7"
+    },
+    {
+      "id": "body-false-branch-config",
+      "sourceSha256": "131530f19b678c1beb50f7af68b6ddfe7f1b9bcd49d5fc3220ead2820e77a1bb",
+      "documentSha256": "6c6c82f864827472843dcfed340196c18b7d5060ab9bc9b4c15769fa80eb0e99"
+    },
+    {
+      "id": "body-direct-config",
+      "sourceSha256": "a6c0934eff94f4091bdde132a5e2c74dd40ec2e57e8618322c5ed6dfce14ab14",
+      "documentSha256": "88bde52211afe7f3392e98929b88c52953e6f435075bc442e555b3c070a4b683"
+    },
+    {
+      "id": "body-usepackage",
+      "sourceSha256": "b5d0b64164075fdaddb1d57ea4abd79f4290aa143147ce74dede5ba0bd95939d",
+      "documentSha256": "773aba6fd1995a1d155d9877a151f60e4850913a3881d3a3a30890fecc74975c"
+    },
+    {
+      "id": "body-usetikzlibrary",
+      "sourceSha256": "40b2cc9558e8a7fa747dfc99f42ce8a9894307f8495ab93d6f30135a67e8fe6c",
+      "documentSha256": "285f0532bdd92f3b7cfad17783a0e9db99d7ffcdade05c031a7851acafc03a0b"
+    },
+    {
+      "id": "unsupported-condition-across",
+      "sourceSha256": "57975b1d764349807ac82d57bcc8dcd8f25c1fecd9264b2799ab674be2afd8da",
+      "documentSha256": "84f37f56cf4679b0d62e88578e378667fa5d82ba2298319e2846d5cd1d3d47ab"
+    },
+    {
+      "id": "unsupported-begin-document-in-condition",
+      "sourceSha256": "e4d791bd96e67f859ffac57901c54112cdbe618e1502993c16dcec435411204c",
+      "documentSha256": "8c5cc287e449df845cab109933a0fa04227e7c7116f063f9a48f0a7c7120fd7d"
+    },
+    {
+      "id": "unsupported-text-before-config",
+      "sourceSha256": "b646333b1d855f248473dfd2ce4e45c5f7a238f911f208d613aa7a1ab6ecb4ab",
+      "documentSha256": "ee35cee35f17d70d6cc927d09e93faa18078d8c5d6fd7827fd4b48aa000a4a14"
+    },
+    {
+      "id": "unsupported-text-then-false-config",
+      "sourceSha256": "51597b9d9729f60244a842801fb623559b57c63be888485619191c99f3f288f2",
+      "documentSha256": "5e53daef7dc1ddfc8029cf8406c4bcd660c7a633e9838957b3e9cf1169bc0161"
+    },
+    {
+      "id": "unsupported-command-after-config",
+      "sourceSha256": "c17bbb104fd88ceca51354a41033e67f216d72492fb2206ff0f0711a58c8fc4f",
+      "documentSha256": "0a27143d2cfa0096c3b835616cba7d6818bc2568e7201eb54fb61244d3edb3c9"
+    },
+    {
+      "id": "unsupported-crossline-newcommand",
+      "sourceSha256": "c16c552868b4af4c6141039071156dd18f0853071011d1382e3e57d855df67ed",
+      "documentSha256": "81950729221757dd3036908db0042ac134b2cfbef43aed0b9e2bbfbc8bbb2252"
+    },
+    {
+      "id": "unsupported-crossline-tikzstyle",
+      "sourceSha256": "36d00bb29b1de4207ba58075b6cb56d0f0591d0da2a531cf4ec6d51e53406943",
+      "documentSha256": "c6252f8decf2021abbb0e15a8c5e65ddffc3448e8997caa23e9a986976c1fbad"
+    },
+    {
+      "id": "split-bare-char-same-line",
+      "sourceSha256": "a73194327d7efa162d1fd4760c373e4b4d0b5832a2924aacd0ce86828b5cf390",
+      "documentSha256": "104c0474394a33a9caebf231401667987118a88eb483c0724d87cb600de4a26b"
+    },
+    {
+      "id": "split-bare-char-next-line",
+      "sourceSha256": "37eb2a6d67222d35158befb2fb915864c3a8475d4e218d400d6017744beea2b1",
+      "documentSha256": "4b98bfdbaa33c9c21a4ab042a6bd035c8029f5a906e27e02219f6461441f7cfd"
+    },
+    {
+      "id": "split-chars-in-args-defs-comments",
+      "sourceSha256": "88a4a3f4423224efbe496bcdf371754e9e02fa4e48d61785dd41bab0afd088d9",
+      "documentSha256": "0df95fcde7d662ec67e8fdb4ed064c8db8dff0503b791f03cfc15dcc723f619b"
+    },
+    {
+      "id": "split-literal-percent",
+      "sourceSha256": "f8c9e8352960da3799b5c658c6b3f0f2dd39de59acfce0c9cbf72ec5e1bc82a8",
+      "documentSha256": "802872a893eed0d07c7d958ee62e47490a4647a32cf199f23bf8ec38c2402daa"
+    },
+    {
+      "id": "split-literal-hash",
+      "sourceSha256": "2d9e01291a7e28dbf656ef5c9b3afc7b3aca0570c024bb7c8c178399e79caad9",
+      "documentSha256": "a87eaab37ac07fcba0d4d4122a8b5407fa8e5178a5827162c9b6c880d5a8c5e0"
+    },
+    {
+      "id": "split-literal-dollar",
+      "sourceSha256": "d0acfeadea5fd3ce3588216f6229c495940b6776f64e59e1776a1112fcfd540b",
+      "documentSha256": "3bf658e2cd0b6cc64de90913e43c241e0c71d248bb5457039e3f5fd664f099ca"
+    },
+    {
+      "id": "split-literal-amp",
+      "sourceSha256": "f66843ae6055e1a241ac589e70b04db9ccae2c2841b4d7393f432f1cd0084598",
+      "documentSha256": "ed3b3aba35f17f47da65edc9ffbf28dd3d57fbc26e630d4a622220b7a7e1b098"
+    },
+    {
+      "id": "split-literal-underscore",
+      "sourceSha256": "c231f5889e05c8217be5df01299ac7cb1f9dec10451dcee8701fd0c8487a70d2",
+      "documentSha256": "a357167da4f57c1cf4b349cfb316b5b28e7964d17f1c523cd7cb433bb6e82f1f"
+    },
+    {
+      "id": "split-literal-lbrace",
+      "sourceSha256": "25d181957d1589cc404c0ad68ae0def0d2db05effd0faaee574895b2f895e266",
+      "documentSha256": "bdeb7667f20cde3e4eb17bab794ecf5c8b75c13dce557b830a223a808276f0ad"
+    },
+    {
+      "id": "split-literal-rbrace",
+      "sourceSha256": "e93977774e85f009f5cfefddf8045d588d2ef16a8677b317f64005417b3705f8",
+      "documentSha256": "f535ad9e263adb22f43e9f0ac981e0640aed34bbc9c0cd1839ec06f69f91ad46"
+    },
+    {
+      "id": "split-literal-next-line",
+      "sourceSha256": "f122387fee929823ae8b022e1be482e12c92a7b1f6f55b68277cc1b523efca5b",
+      "documentSha256": "2267907f9871894c8558f2aaaa866c5ac00d8a1d7e941195da72b845e3bf642d"
+    },
+    {
+      "id": "split-literal-in-operands",
+      "sourceSha256": "651be08c2af9514069bb9769889050de54610a9561f45c30a31a53810e714616",
+      "documentSha256": "65467f7f9dba89e291dfe211cddc9a4b8122c19b8f6c5455fb9d706d7456040a"
+    },
+    {
+      "id": "split-unmodeled-before-config",
+      "sourceSha256": "7d41c17e82288db266e38b772d1ad7ea42ff76e31fe6d8f109a74a2068d1ffc1",
+      "documentSha256": "f192af4cb464912f9d8f25bafad35f12a609417137a6bfdede2b44a3f652ad93"
+    },
+    {
+      "id": "split-continuation-lines",
+      "sourceSha256": "55190c7b176abd94c2c4c3cb4dc582931c39a530b343aeb3ec4a2316dfa3e799",
+      "documentSha256": "ea94407142feb6ca0842a3c7aebfd38c91927f724d260df3d01c741d23a92cde"
+    },
+    {
+      "id": "split-text-line-stays-body",
+      "sourceSha256": "886f126edaf9706009ad5ea7dd757d260a29907d241db95c4c1d8b3275a500e9",
+      "documentSha256": "4b98bfdbaa33c9c21a4ab042a6bd035c8029f5a906e27e02219f6461441f7cfd"
+    },
+    {
+      "id": "split-star-commands-plain-tikz",
+      "sourceSha256": "72d23f1cc4fe8ce902efc302c89eebe403c3c87d41eb1f7bf065b8d7519ba2c8",
+      "documentSha256": "d3e650e6026f84db49ead9596ebc914e6fd72b3f1d2ee8b0ff91d596a531ca55"
+    },
+    {
+      "id": "split-star-commands-plain-char",
+      "sourceSha256": "39b60713b6abceecbe8142c06ec082fb771f9ed14e64dae9a6348a3eb762ab05",
+      "documentSha256": "d171c9acffb11970f3b6283618dcf4c6b8f9c747c06324ea4df5213689ece192"
+    },
+    {
+      "id": "split-star-commands-plain-literal",
+      "sourceSha256": "41491047f88403297340d049f90e62c83082f7be01142e912c69f1fb149fc3b5",
+      "documentSha256": "79eaab172882d850ebab030b421e9692dee33c910a9093cd059e297b7c4229ed"
+    },
+    {
+      "id": "split-star-commands-star-tikz",
+      "sourceSha256": "78923490a951e06539e31c7193c855048f5c8b995543bd8c034e2f02f1abd9e4",
+      "documentSha256": "3dd2712a9ee53e059b226d97bbdef372b0d43ad9852f2c81fae6286107f50d72"
+    },
+    {
+      "id": "split-star-commands-star-char",
+      "sourceSha256": "0899ea1f87a7f93f35d2bd589f119df027cd98bbdf2fad219e7a7314d8a5702c",
+      "documentSha256": "5b09fda826d47eed3c380a1aa19ec583138ccc748973b496596a05f487dc8b52"
+    },
+    {
+      "id": "split-star-commands-star-literal",
+      "sourceSha256": "f72649d776b5ff3edce698ed87b0b9db29287867624a20bdd90821b36a4d08dd",
+      "documentSha256": "7ff1cded8be5d5a34b1b26bc3f79a3f7b99c169b77bef2ecfca8ba163e0786ec"
+    },
+    {
+      "id": "split-star-commands-space-star-tikz",
+      "sourceSha256": "9a093f1217ea344c8ee2925746c3740a2b322cc75a0c80cc1cfa8d21e458350f",
+      "documentSha256": "5c343ea9db111e0c25b4da91dba26305ff2fdd38edae36fe96395d6e48b8befe"
+    },
+    {
+      "id": "split-star-commands-space-star-char",
+      "sourceSha256": "8c66bf912a9ce8222ab93ead65eb774d25198bd9091eeb9db87d586fdc0a7b21",
+      "documentSha256": "38e96e4f84054d578cfbdef260c9fbfdc2cf4e23c3a7bc78dba4dedfa6fcf806"
+    },
+    {
+      "id": "split-star-commands-space-star-literal",
+      "sourceSha256": "5b54cd2b1c9b8372755fda56f21ad62ec90f7482451ce81efbbe9ccc426e31ba",
+      "documentSha256": "2f94d3450ff1723592f5ddbee25fee6d128f4f11e3f2f3c24432a98bc348879f"
+    },
+    {
+      "id": "split-star-commands-newline-star-tikz",
+      "sourceSha256": "24f73bdacbcf6fc227d149f8b1de7bbc14cb9e1018c9c30574cb658f4f5ed327",
+      "documentSha256": "78ff45259df8e1be9e0db91e60084299d9569a6bfe6dc61ca6c82e5cb8e9c4d0"
+    },
+    {
+      "id": "split-star-commands-newline-star-char",
+      "sourceSha256": "32edc828ef810e425e9da2038520a787607883d8985256190aa5d72f3045d2b4",
+      "documentSha256": "ec09cb28b37844e3c62e7729d6dc5bd908907a6d8b1fede9961cf26555335a3c"
+    },
+    {
+      "id": "split-star-commands-newline-star-literal",
+      "sourceSha256": "b81c2c88d36db2a528752352f48c5e1c89a3059e5f07dcdc8117b766b75bc5fc",
+      "documentSha256": "84b1b8a0db835c1c231cc540232b6265ff03522ed940e7491fbd53300833e559"
+    },
+    {
+      "id": "sig-xecjk-trailing-space",
+      "sourceSha256": "d698f2e0214cd3f8c4db540ea8a960c412f584a32d7e5217fcfa8cacdd4b0c88",
+      "documentSha256": "28b04e4b3292280699ef42a52c04e483773953a45b3dc566e47b8ddaa13ebe22"
+    },
+    {
+      "id": "sig-xecjk-trailing-next-line",
+      "sourceSha256": "e3a39730ec37638ed22e8139e1d607966134c99e059cf18477dc7500f49adcb1",
+      "documentSha256": "5ed77d82622556337588310611a30c407d45fa73795d609c5ae707980e8d66c1"
+    },
+    {
+      "id": "sig-xecjk-leading-and-trailing",
+      "sourceSha256": "a0222e6b815872ca5c083c7095b42565c43f72f55cfb9e4c11292aecbb7b76ea",
+      "documentSha256": "c65d52e65fce34ec08532c764ad866a75f6308fc70246e79e52d2ac8175508e5"
+    },
+    {
+      "id": "sig-xecjk-trailing-after-blank-line",
+      "sourceSha256": "f14d61ee0c74963f21a93ddd7a68d4cd26333e5616c481c2a0a660c08babfc1c",
+      "documentSha256": "7c7dc94458bcbf1dd9857ae9f767a6d1f33f2bb97e8176301f21cb862b3e8c08"
+    },
+    {
+      "id": "sig-xecjk-trailing-comment-then-blank",
+      "sourceSha256": "a464802a996424fe01a32e2d6d251e9c5a9c16ea3e455e564072b1cf8e082b40",
+      "documentSha256": "d6b25bde31594302a52b4d3c191a4fac31c6aab5442e84fc660b9b2cc613c075"
+    },
+    {
+      "id": "sig-xecjk-trailing-after-comment-line",
+      "sourceSha256": "394e3269571f2fd30fff63aa3d58f44e108c9244bf82eae5fb71c118375225bf",
+      "documentSha256": "6b8287fcbdd7f0a515305ad87a9939159591af5eeaffa2e2544702e3e366900b"
+    },
+    {
+      "id": "sig-fontspec-rm-control",
+      "sourceSha256": "db7ebac07e14966342014515910df00d986613b2e9833976c2625739a036d936",
+      "documentSha256": "5be866cdc3aba6097bb6b3fb3fbefebdedd1efdff5f9a1536854028182443018"
+    },
+    {
+      "id": "sig-fontspec-rm-same-line",
+      "sourceSha256": "607c0414e997934a25b3442b956c5c251cdfc7f4c89ffbfc810b00eed4e38224",
+      "documentSha256": "946994d6a4e0539b2b63a5c089a4e656f110a8af6e4beb532149985a0dd105a8"
+    },
+    {
+      "id": "sig-fontspec-rm-next-line",
+      "sourceSha256": "2a12f9bac8dc241e9e2985318fd88a76b8b20786417ba8ef33a380fd23d3b31d",
+      "documentSha256": "b888b4f2ba42e2309647ec843342e14140612b1acbedca22dde1f0b25ea91e7d"
+    },
+    {
+      "id": "sig-fontspec-boldrm-control",
+      "sourceSha256": "952e6592920e0d01e253cb87f833aa853e22e9c69fa7ddb6792eaf0de5be0979",
+      "documentSha256": "c6507ce90994e30dfed9e3600ed48cf78c6f39ed387b0e3dcb24dcace23c95d1"
+    },
+    {
+      "id": "sig-fontspec-boldrm-same-line",
+      "sourceSha256": "bd70cdd09b654bf369d80483e60c6e1bbecdb5a879a065e48175d8b8fac97718",
+      "documentSha256": "42b37c7dfb9266839b7498f48590a434ef42684ba67d06ef76edc19ce879938f"
+    },
+    {
+      "id": "sig-fontspec-boldrm-next-line",
+      "sourceSha256": "b955cc62eb37429f1319e666601d1ec3c6f01c5feb0e246d211b72fc48bca858",
+      "documentSha256": "1c763fe30bef09c82c73b3afb786e3370e7dafe69a0592babf73197f603ad4a9"
+    },
+    {
+      "id": "sig-fontspec-sf-control",
+      "sourceSha256": "ad54883c202bb6952b513e8e7b3c4312a32cf86b4584e84292e1e90f2daebfb2",
+      "documentSha256": "5e035714d97968ecd20b7d2c2f680fb32b41ad1c274a24a8862d121ddeb4c824"
+    },
+    {
+      "id": "sig-fontspec-sf-same-line",
+      "sourceSha256": "5665ecad5d86cd522fe6cce07509555c435d13db7c575688c57a9a56d6b42917",
+      "documentSha256": "a44dd8035bc55be40c3925bc2224ad78fc90a22af8c522e1ba01aa62c473e440"
+    },
+    {
+      "id": "sig-fontspec-sf-next-line",
+      "sourceSha256": "bab9bba91d485c1281d3f7073fd46425ccb29e8ec5f2116b215f21e3a999834c",
+      "documentSha256": "744cf592306f56271e3b44b03474c485fe8a2ec5ae7824815f990cb2883518c8"
+    },
+    {
+      "id": "sig-fontspec-tt-control",
+      "sourceSha256": "9f5e86fd7d165ef264e5b810e86a4afdcf2884200c30abe8e190c9d7173fabed",
+      "documentSha256": "8f6aaf8084ce144ab4ff17c5bc36f9ea70504323e9b07ebd0961c889e25b2e78"
+    },
+    {
+      "id": "sig-fontspec-tt-same-line",
+      "sourceSha256": "3f21d8b6f7578699b71a8007fa088e7977567016fad5c3bbe335d6394355375a",
+      "documentSha256": "5df429dedfd0b46cd99d31e2669c6d919362deb9d814c30398eeee5f66f252cf"
+    },
+    {
+      "id": "sig-fontspec-tt-next-line",
+      "sourceSha256": "5833657cd78e5244e9d3dc49cf14e81ddc0538e82d858b5455fc83b7c702397a",
+      "documentSha256": "0f74487f0648bf8502bcc064085e6065ab71f7ae0213bc52307946931022c6cd"
+    },
+    {
+      "id": "sig-usepackage-options-and-date",
+      "sourceSha256": "623f3e615b694e151e012d23a18bdfc206bfa2250a6a1a7843314e70a108729e",
+      "documentSha256": "975e82a985f13c5ae064212273a378d55f119222b48c1d7a163669c1189cc5aa"
+    },
+    {
+      "id": "sig-usetikzlibrary-next-line-bracket",
+      "sourceSha256": "c423614067ef1aaa93f935da30534473c66f19f7ded6ed17941806c8d79e94c5",
+      "documentSha256": "605701621a9559f1c0fecf1d43f768e88efde389b974b774ebb6504ece20a59b"
+    },
+    {
+      "id": "sig-xparse-nested-trailing",
+      "sourceSha256": "98b4a37feff70b42e07b668b844a3c65d009ef3b9c89483b619fa6322d1c9e84",
+      "documentSha256": "0dd21892166ea869238b1f264bfb3d7415c2d058f513fe3f9584818875cf4d5c"
+    },
+    {
+      "id": "sig-xparse-nested-leading",
+      "sourceSha256": "e6231748b26c7dfa568696aec3a174c82b53b4caa2aa8919b90fae536b82ec4a",
+      "documentSha256": "6fe6a92714b3ba017fd41bd285d15f507009f7f2bd998fee7642dcb5ba4fd312"
+    },
+    {
+      "id": "sig-xparse-nested-fontspec",
+      "sourceSha256": "ea583c6200fe7bbdb2cbbf45b8c9f8d194d28b386d9e8332aa53242bc4f3735b",
+      "documentSha256": "9c12d7bb74734eed36373fc16993564700f8fa1242164ab0b8f11dcbf2f88b1e"
+    },
+    {
+      "id": "sig-xparse-braced-bracket",
+      "sourceSha256": "064af6dfc5b61555d3ca2655db1fcf50a9abd0d9459578e19149f7d0038c6497",
+      "documentSha256": "73d143337c869509f6fad2704bf27e622f83fdc2a31aa560673e5230a1ec0f00"
+    },
+    {
+      "id": "sig-traditional-default-bracket",
+      "sourceSha256": "30598bb70e42cf2b7a1da54c085dae6ddc4fb34d521d632983e5ebdd2b08bd88",
+      "documentSha256": "918cbb486511784752a0d1f5d72ffd2423f26912b5a8159b55a74431f9aea581"
+    },
+    {
+      "id": "shell-grouped-body-same-line",
+      "sourceSha256": "473541f233d70a921a10e19780cc1f639940e1357d5c99d9b085dfbf64d8df13",
+      "documentSha256": "80b5262dfee8765db058c8cb0f63eae110778155335288b2b57197f425b68479"
+    },
+    {
+      "id": "shell-grouped-body-next-line",
+      "sourceSha256": "ac260af483bd9a02c6907b4bf72dac7ae7f725f8a6c8af3e90616f63e0a0daba",
+      "documentSha256": "80b5262dfee8765db058c8cb0f63eae110778155335288b2b57197f425b68479"
+    },
+    {
+      "id": "shell-documentclass-options-date",
+      "sourceSha256": "7729ff3a697ec4feb8d6ef1af57c26825815f2c3ef8c612ce5bd0aa757da4cff",
+      "documentSha256": "ba2b502c8eac426a15488efb89167e9409fab44abe954df256799dcb058c3451"
+    },
+    {
+      "id": "shell-trailing-after-end",
+      "sourceSha256": "0a19005c1d56173a384dd7f4a364f06585a3db87b495c10140278f56072e7611",
+      "documentSha256": "6176e69fe14fc298529b4e40f5556f43f99126deb74c068dfa6f544ad5043cb3"
+    },
+    {
+      "id": "ctex-windows-heiti-then-bold",
+      "sourceSha256": "a47062a04d4da07474633b33f9192daddeb95f7701590da037a55a7257bc01c8",
+      "documentSha256": "8041458d4a17e2e3e151f99e11b8b236657aab663dbd2df3ad820305aa90eb86"
+    },
+    {
+      "id": "ctex-windows-bold-then-heiti",
+      "sourceSha256": "4a9cabbb3f7ca123940bd315d2c9833509eb6a2ebcf14152f0c480251f253c0a",
+      "documentSha256": "8d1d11ffb84a6b742ced369767f11c71a45c181ffab3b95112c368dd896c2099"
+    },
+    {
+      "id": "direct-simsun",
+      "sourceSha256": "5a02d7b832c600b2b65c22497dc2ec1baecd4b1cb67e7cc8e9ef4f8e79410f76",
+      "documentSha256": "ccca0358ed4e747a0e95ac2a2e2e2ca0ce061eb1551473a317aa9d67e2ecf241"
+    },
+    {
+      "id": "iffontexists",
+      "sourceSha256": "12769bb8991bd1236dc2541b608184bad2edaf453b81363ad0c9e97bd81aaaf6",
+      "documentSha256": "c33a8bd021fbcbdacbd0a0291ed54ecc878cc1d7e1ff13202dc87487bec4a3a4"
+    }
+  ],
+  "coreCases": [
+    {
+      "id": "core-14-circuitikz-basic",
+      "path": "tests/corpus/14-circuitikz-basic.tex",
+      "sourceSha256": "fa443a1a9bcc939160e6bd0b1e692cceb41dd4bc4530644d0659687ad4781d79",
+      "documentSha256": "cc02803b131c3a8c219f5d8305e3735ed64b2f3ab6e0030207aa9f798d8c9a20",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR7"
+        ],
+        "svgSize": {
+          "width": 129.22,
+          "height": 83.19
+        }
+      }
+    },
+    {
+      "id": "core-15-circuitikz-siunitx",
+      "path": "tests/corpus/15-circuitikz-siunitx.tex",
+      "sourceSha256": "ed3bc2a86cde9146f4ca7de77a039313d35b0e303d5917da360681889260cc18",
+      "documentSha256": "350e1b8848675bf4edf4060db3c95c847aa77e054fc5caaa8e041ae8ca13df3a",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMR10",
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 113.78,
+          "height": 81.12
+        }
+      }
+    },
+    {
+      "id": "core-16-chemfig",
+      "path": "tests/corpus/16-chemfig.tex",
+      "sourceSha256": "289549e0851bfda0f4626c90979eeddf3016dbae462c7d5e43d5fe137d039062",
+      "documentSha256": "9e7bf567bc5dbcb74e75f42d7ca851f82169d4756da2d4294074fcc7d2591f37",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^LaTeX Warning: Label\\(s\\) may have changed\\. Rerun to get cross-references right\\.$",
+            "reason": "The isolated chemfig molecule enables remember picture and writes a PGF position marker. It has no cross-picture position consumer or user reference; the complete frozen TeX Live emits this same generic notice in one pass."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular",
+          "LMRoman7-Regular"
+        ],
+        "svgSize": {
+          "width": 90.85,
+          "height": 67.02
+        }
+      }
+    },
+    {
+      "id": "core-17-tikz-cd",
+      "path": "tests/corpus/17-tikz-cd.tex",
+      "sourceSha256": "a37fe9ad31bf9db874aaac59a52876629bf2627a78e14d85c6cff07f49248998",
+      "documentSha256": "cf2b6a2a0623183f316e0bfff24d8cc890b8cf808c8c7235e981429ee435415b",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMMI7"
+        ],
+        "svgSize": {
+          "width": 56.92,
+          "height": 48.87
+        }
+      }
+    },
+    {
+      "id": "core-18-tikz-3dplot",
+      "path": "tests/corpus/18-tikz-3dplot.tex",
+      "sourceSha256": "bcd8aa619eeb3d012cb02415ba7a7b4d805e77bb53a1751bac7d5b4386fca523",
+      "documentSha256": "f0f745918396d8bf68eae5a02babe1920a5a4c5395f6e18c1603e78bb9bddced",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10"
+        ],
+        "svgSize": {
+          "width": 83.02,
+          "height": 88.09
+        }
+      }
+    },
+    {
+      "id": "core-19-tikz-feynhand",
+      "path": "tests/corpus/19-tikz-feynhand.tex",
+      "sourceSha256": "470faa7329796c0811b6915f291cfd0d351e288a7f3c9f3a5b84cbb0085dbbbf",
+      "documentSha256": "cb8e68ef61329f29e43bb63b7fc85a563e5fd7d05b4cc9b2f8ca2a47b085065e",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^Package\\ tikz\\-feynhand\\ Warning:\\ Consider\\ loading\\ TikZ\\-Feynhand\\ with\\ \\\\usepackage\\[$",
+            "reason": "The original source loads the TikZ library directly; the same frozen library emits this package-loading advice."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [],
+        "svgSize": {
+          "width": 113.88,
+          "height": 46.29
+        }
+      }
+    },
+    {
+      "id": "core-20-quantikz",
+      "path": "tests/corpus/20-quantikz.tex",
+      "sourceSha256": "ce109be4896d697fd7cfde87f3fa62a6295f83444dd1fe21b68a3a5243d7b4fc",
+      "documentSha256": "b903286d27a73add11de724fb9f69d6cb47acbcc1393de14a563974f24255aab",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR10",
+          "CMSY10"
+        ],
+        "svgSize": {
+          "width": 111.24,
+          "height": 49.28
+        }
+      }
+    },
+    {
+      "id": "core-21-tkz-euclide",
+      "path": "tests/corpus/21-tkz-euclide.tex",
+      "sourceSha256": "75869cdcf43998eadb75995a41f9347916d14dbb03b1833b7a3b370ff70af4f5",
+      "documentSha256": "33ae53b915e662cb6fa4c5bd1a6317b78f106a022b3eae321b9545b547af0cd0",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10"
+        ],
+        "svgSize": {
+          "width": 127.79,
+          "height": 124.09
+        }
+      }
+    },
+    {
+      "id": "core-22-tkz-fct",
+      "path": "tests/corpus/22-tkz-fct.tex",
+      "sourceSha256": "f597f2db71f74bd5987ad354d97a5d02b361913d1b26e6f096da22c15ce2af2f",
+      "documentSha256": "fc08253c57db8fa781f98af7ba56bf53ef246676e6a24c4cb5e82ba17eaec3d7",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR10",
+          "CMSY10"
+        ],
+        "svgSize": {
+          "width": 138.76,
+          "height": 192.98
+        }
+      }
+    },
+    {
+      "id": "core-23-tkz-tab",
+      "path": "tests/corpus/23-tkz-tab.tex",
+      "sourceSha256": "fc9c840de297231378cfb7ecbbc3bbdde1cebea60a8aa69f4be8ecf01d25e367",
+      "documentSha256": "80b904d1845a4f134464f50951398760cf1831af2ef4384b65ba9a7ed47aa4df",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR10",
+          "CMSY10",
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 255.52,
+          "height": 113.78
+        }
+      }
+    },
+    {
+      "id": "core-24-tikzlings",
+      "path": "tests/corpus/24-tikzlings.tex",
+      "sourceSha256": "99eb8d0694b344c54f75b39d89dab96495358b94fbb1babb2ca589971c7482fe",
+      "documentSha256": "452a52c898571bf08c4e3fe3133ae03c2955ae2b5a4d7062e81d7a06c05f3660",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^xdvipdfmx:warning:\\ HSB\\ color\\ converted\\ to\\ RGB:\\ hsb:\\ <0\\.08333,\\ 0\\.28667,\\ 0\\.875>\\ ==>\\ rgb:\\ <0\\.875,\\ 0\\.749577,\\ 0\\.624164>$",
+            "reason": "The retained animal drawings specify HSB colors, which the frozen xdvipdfmx converts to the same recorded RGB values."
+          },
+          {
+            "pattern": "^xdvipdfmx:warning:\\ HSB\\ color\\ converted\\ to\\ RGB:\\ hsb:\\ <0\\.05,\\ 0\\.572,\\ 0\\.925>\\ ==>\\ rgb:\\ <0\\.925,\\ 0\\.55463,\\ 0\\.3959>$",
+            "reason": "The retained animal drawings specify HSB colors, which the frozen xdvipdfmx converts to the same recorded RGB values."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [],
+        "svgSize": {
+          "width": 132.62,
+          "height": 60.38
+        }
+      }
+    },
+    {
+      "id": "core-25-fonts-five",
+      "path": "tests/corpus/25-fonts-five.tex",
+      "sourceSha256": "dd9e4c5b117a29bf89556ab108e1cefd77f5f834eb4e9c5e67a2aad191dd93b9",
+      "documentSha256": "060cf9cb79c7c3b1d36e01b4234297d278e9c022af40c48601d291466177f7af",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "EUEX10",
+          "EUFM10",
+          "EURM10",
+          "EURM7",
+          "EUSM10",
+          "rsfs10",
+          "rsfs7"
+        ],
+        "svgSize": {
+          "width": 200.94,
+          "height": 13.93
+        }
+      }
+    },
+    {
+      "id": "core-26-pgfplots-libs",
+      "path": "tests/corpus/26-pgfplots-libs.tex",
+      "sourceSha256": "bfb1015e76b9acc7d64ec15b2a57746e1b20310725afe52b8c016d9214b5cc70",
+      "documentSha256": "99589a343baa365bbddc43368c63d3be317c3db14808a8e4608a97a36931db9a",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMR10",
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 352.02,
+          "height": 148.75
+        }
+      }
+    },
+    {
+      "id": "core-27-tier-a-spotcheck",
+      "path": "tests/corpus/27-tier-a-spotcheck.tex",
+      "sourceSha256": "88e9e5e143c135f785752d23da25985cb25905137566a9360b9ff27a8d09b8f2",
+      "documentSha256": "554443a0e30dc16f59d49a34937c9a549ede8978f625577783f8c8a36f0cd1c8",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 213.4,
+          "height": 253.99
+        }
+      }
+    },
+    {
+      "id": "core-28-catcode-parity",
+      "path": "tests/corpus/28-catcode-parity.tex",
+      "sourceSha256": "874ea50902d0f8012a2330251db0b05eaef0b312f38280aab5ac456876f7e4b5",
+      "documentSha256": "4141ef29a0d13b3a7ca5fbf6b95bb7703010b233e0dac0e1fd33e5cf2de4f7fd",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 106.16,
+          "height": 17.0
+        }
+      }
+    },
+    {
+      "id": "core-28-option-clash",
+      "path": "tests/corpus/28-option-clash.tex",
+      "sourceSha256": "4b287bfea1a8946835e7a1c58fd105b59fe68b7009ea4f38d3accbd1b16a4da2",
+      "documentSha256": "2afea856fecccf29c9df8667573aa7c8aebba65654654b3f17703d0b72c3d495",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMMI5",
+          "CMMI7",
+          "CMR7",
+          "CMSY5",
+          "CMSY7"
+        ],
+        "svgSize": {
+          "width": 140.18,
+          "height": 29.75
+        }
+      }
+    },
+    {
+      "id": "core-29-bfseries-tabular",
+      "path": "tests/corpus/29-bfseries-tabular.tex",
+      "sourceSha256": "8249dba921c156bf9c68696c00d33adf747d96cd58ba3f52da7583c35f8a0cff",
+      "documentSha256": "58049353816ea8a2bbccb8843175abb34c4f6d547508eaf4e40d0ddd704b7642",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Bold",
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 62.05,
+          "height": 23.91
+        }
+      }
+    },
+    {
+      "id": "core-30-pazo-bb",
+      "path": "tests/corpus/30-pazo-bb.tex",
+      "sourceSha256": "c53982cbbed41234e673e7e16931b0c7b786af81f387f0ed60e317a4f0d6da0b",
+      "documentSha256": "d50e7608f623418097db8600f6384fbba96d9b1fb5edec13e464a3fef1ab21f3",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "PazoMathBlackboardBold"
+        ],
+        "svgSize": {
+          "width": 32.69,
+          "height": 10.17
+        }
+      }
+    },
+    {
+      "id": "core-31-pazo-sc",
+      "path": "tests/corpus/31-pazo-sc.tex",
+      "sourceSha256": "eb65f4d3772320a3fb4f2c11bbca32ccb6870fe40dcaa0aeeafdec3c524b837d",
+      "documentSha256": "8a40e51c1e60d60376101d6a9fc28c1b379f82de8875d79ba9ce7b6a6cfdd690",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMR10",
+          "LMRomanCaps10-Regular",
+          "URWPalladioL-Ital",
+          "URWPalladioL-Roma"
+        ],
+        "svgSize": {
+          "width": 101.23,
+          "height": 8.16
+        }
+      }
+    },
+    {
+      "id": "core-32-pazo-euro",
+      "path": "tests/corpus/32-pazo-euro.tex",
+      "sourceSha256": "ab7bd707cd43e4e6a6e5dff9178964c49d6451c6322de51032ce3b4cf2bc9422",
+      "documentSha256": "951b18785f4ab8e6539991083692df0b06df960e5c26c89a04160c56cdc5b819",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular",
+          "PazoMath"
+        ],
+        "svgSize": {
+          "width": 21.19,
+          "height": 7.28
+        }
+      }
+    },
+    {
+      "id": "core-33-ts1-text",
+      "path": "tests/corpus/33-ts1-text.tex",
+      "sourceSha256": "8b5fc756c174528f8a6a705e28226c5996677f526503b1b118088272fea37759",
+      "documentSha256": "be9b51cf69ba271e8d1083bbd44578e4168457721b9e5970c6adbc6b17b7b109",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 69.76,
+          "height": 9.4
+        }
+      }
+    },
+    {
+      "id": "core-34-ts1-sizes",
+      "path": "tests/corpus/34-ts1-sizes.tex",
+      "sourceSha256": "b169be9a94dc55ea5bed806fc4be7f9c94af5a1c9d712db12a14fb03e7adb943",
+      "documentSha256": "ff03b6c6edce946031b357a593fe4e4348d3f40614e4c1106936582f98449bf7",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular",
+          "LMRoman12-Regular",
+          "LMRoman17-Regular",
+          "LMRoman5-Regular",
+          "LMRoman7-Regular",
+          "LMRoman8-Regular",
+          "LMRoman9-Regular"
+        ],
+        "svgSize": {
+          "width": 919.6,
+          "height": 23.4
+        }
+      }
+    },
+    {
+      "id": "core-35-siunitx-micro",
+      "path": "tests/corpus/35-siunitx-micro.tex",
+      "sourceSha256": "43fdb33f4e9096cd368dc1b1d5cd09df15ec3e64bfa746298f1fe325a6fa615e",
+      "documentSha256": "6cde994cad1c7bb9f9a313173bc61452bd63a9577c19a4adec918dbc8acd1831",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMR10",
+          "CMSY7",
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 53.84,
+          "height": 8.96
+        }
+      }
+    },
+    {
+      "id": "core-36-fontenc-t1",
+      "path": "tests/corpus/36-fontenc-t1.tex",
+      "sourceSha256": "01d9299a9f1103b277c24c7a9036fe575d0cf8d75968eb2698990907f30af62d",
+      "documentSha256": "d4a9ccd2ace4355c3b11af911c353a0554bfeb0813ab4e3187b241341278dbb1",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMEX10",
+          "CMMI10",
+          "CMMI7",
+          "CMR10",
+          "CMR7",
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 116.28,
+          "height": 11.1
+        }
+      }
+    },
+    {
+      "id": "core-37-inputenc-utf8",
+      "path": "tests/corpus/37-inputenc-utf8.tex",
+      "sourceSha256": "0564c3799d2730753830182a9a2906279b4fe466c755162b1a46db27ccbeb2ac",
+      "documentSha256": "0555fe74bdb9a98a711e613d454400324d5532c6c9e1b3b56093695bf4d66cec",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^Package\\ inputenc\\ Warning:\\ inputenc\\ package\\ ignored\\ with\\ utf8\\ based\\ engines\\.$",
+            "reason": "XeTeX is Unicode based, so the retained inputenc declaration is ignored by the same frozen package."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 89.19,
+          "height": 10.94
+        }
+      }
+    },
+    {
+      "id": "core-38-lmodern-first",
+      "path": "tests/corpus/38-lmodern-first.tex",
+      "sourceSha256": "44c54e6a6e2e480f183fbc3d66ed6365166d3cf3226afa03787d5e6d4c225dcf",
+      "documentSha256": "b7461fcc3cf499f4ddbc4cffd5c9d70100baa5e00fe80ca6a456f9dd2635d546",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMMathExtension10-Regular",
+          "LMMathItalic10-Regular",
+          "LMMathItalic7-Regular",
+          "LMRoman10-Regular",
+          "LMRoman7-Regular"
+        ],
+        "svgSize": {
+          "width": 116.28,
+          "height": 11.1
+        }
+      }
+    },
+    {
+      "id": "core-39-lmodern-last",
+      "path": "tests/corpus/39-lmodern-last.tex",
+      "sourceSha256": "f027976abcac3f84547ec836cc8b3c5d74e8173584ffe17cc03cc1aee8c32909",
+      "documentSha256": "b4c33e45691bdbdd9a1dcc8bceb6df4231a1cdd605149996556ee69728a41437",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMMathExtension10-Regular",
+          "LMMathItalic10-Regular",
+          "LMMathItalic7-Regular",
+          "LMRoman10-Regular",
+          "LMRoman7-Regular"
+        ],
+        "svgSize": {
+          "width": 116.28,
+          "height": 11.1
+        }
+      }
+    },
+    {
+      "id": "core-40-circuitikz-styles",
+      "path": "tests/corpus/40-circuitikz-styles.tex",
+      "sourceSha256": "a213334a4b9df0829966e00e480997b7fbd2e67b3ad84691214a972ebc5eb56a",
+      "documentSha256": "19dd8ea4248d3bb13914a4df633b9d8cf15abe305aafe078374c8ce485cb9844",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10"
+        ],
+        "svgSize": {
+          "width": 177.91,
+          "height": 26.1
+        }
+      }
+    },
+    {
+      "id": "core-41-bm",
+      "path": "tests/corpus/41-bm.tex",
+      "sourceSha256": "a72b1ef269b5695f38496026ea91a7fd9f004b2527624e79b44f612e20d1d2b3",
+      "documentSha256": "85549aceef23465256a429411f2ff8c23c8bf2991fa2a6c50d46f19730a20605",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMBX10",
+          "CMMIB10"
+        ],
+        "svgSize": {
+          "width": 27.48,
+          "height": 7.64
+        }
+      }
+    },
+    {
+      "id": "core-42-booktabs",
+      "path": "tests/corpus/42-booktabs.tex",
+      "sourceSha256": "bed953fd938b50170e1e7dcbab144b5464c719ceb6e73c18b5c5922b487cc26b",
+      "documentSha256": "42f86f3022bb849d97364608a56e5bb3dbe7903dcb4f736dc06625e40b2add12",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 38.44,
+          "height": 35.02
+        }
+      }
+    },
+    {
+      "id": "core-43-multirow",
+      "path": "tests/corpus/43-multirow.tex",
+      "sourceSha256": "63b0dd8152329e7b637325b6b1ed45384b67515d764c0c55be54eb3089078ba6",
+      "documentSha256": "58ffadbb4b8391dd03da30b95aa5f04548697174ce69485b8592f486f4675890",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 36.36,
+          "height": 24.71
+        }
+      }
+    },
+    {
+      "id": "core-44-makecell",
+      "path": "tests/corpus/44-makecell.tex",
+      "sourceSha256": "c54114aab8c30e141448e82eb1f825040492293f197e90e5d022941a58c3f061",
+      "documentSha256": "c20a0763187f6f6e865304115ff6537d3b5d6644c25b364f4beea9a0dec53541",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 40.79,
+          "height": 23.91
+        }
+      }
+    },
+    {
+      "id": "core-45-tabularx",
+      "path": "tests/corpus/45-tabularx.tex",
+      "sourceSha256": "04b7d0e59802b10620ffaf1eccfcb229d1a13f30f4491c2331acf1c580772081",
+      "documentSha256": "3c24d3628cff5008e8edf93c8fb6276af97dafc5029f7011c92efd1af29deb44",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 170.08,
+          "height": 11.96
+        }
+      }
+    },
+    {
+      "id": "core-46-dcolumn",
+      "path": "tests/corpus/46-dcolumn.tex",
+      "sourceSha256": "b2864ce20996b2ddfc7cf588bb9c545a741acaf97497c2558d5ccf2cac0f0a51",
+      "documentSha256": "62bb9fcfe8a5115775483e76e0c4a435177f79bada886812fb0005bd1dc823a5",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR10"
+        ],
+        "svgSize": {
+          "width": 34.65,
+          "height": 23.91
+        }
+      }
+    },
+    {
+      "id": "core-47-hhline",
+      "path": "tests/corpus/47-hhline.tex",
+      "sourceSha256": "d02af7ae01c39af667107bfed84c04cc142010bf2600cbd01463929ac86958f1",
+      "documentSha256": "70f5ed41618858175c0247615487050d912aee759ecc95483558df88ff609ec4",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 38.44,
+          "height": 29.89
+        }
+      }
+    },
+    {
+      "id": "core-48-bigstrut",
+      "path": "tests/corpus/48-bigstrut.tex",
+      "sourceSha256": "70afc8a32d0d524a09106479e9dd7c8c04b1cd84a31897dd8f34b17b2a2ba780",
+      "documentSha256": "d94189755f06d4613a138e5700caeec9d4eb5f37b25c2d0beff65922f8583a7a",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 19.43,
+          "height": 29.09
+        }
+      }
+    },
+    {
+      "id": "core-49-bigdelim",
+      "path": "tests/corpus/49-bigdelim.tex",
+      "sourceSha256": "8e01eb3dc1260e037e97569391916a70404aae97656be3b450f6577733308301",
+      "documentSha256": "633e304ed71a5f31ce181566ced5ba06b5ca59e49e07e994b002162d89fc1597",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMEX10",
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 62.7,
+          "height": 23.91
+        }
+      }
+    },
+    {
+      "id": "core-50-forest",
+      "path": "tests/corpus/50-forest.tex",
+      "sourceSha256": "677e5a64eb5d857106d2b9ccbb90b561245239223610053de29ef3078f8ada35",
+      "documentSha256": "3a5891bcb532eb6bf3c7f96e779f6c0f785c4f2029269143373022bee913faf8",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 55.23,
+          "height": 42.51
+        }
+      }
+    },
+    {
+      "id": "core-51-mhchem",
+      "path": "tests/corpus/51-mhchem.tex",
+      "sourceSha256": "2cc994601c7f16118a53a018a095b3a6ebbd43f7e71a0e1176767a4db1d87b80",
+      "documentSha256": "7d5512085b8923269f26829327fe6f15ba1cd1a43507375718ba48e19bddfb3f",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMSY10",
+          "LMRoman10-Regular",
+          "LMRoman7-Regular"
+        ],
+        "svgSize": {
+          "width": 85.69,
+          "height": 8.52
+        }
+      }
+    },
+    {
+      "id": "core-52-braket",
+      "path": "tests/corpus/52-braket.tex",
+      "sourceSha256": "c26e4a737f7e5f84ef0b5290b09bce9c4eb8257fd31fced54f4f78dcf8b4d86c",
+      "documentSha256": "dd525223e213600fa4be1827b72226c803485d01671ca30b2ee8a1a51194f609",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMSY10"
+        ],
+        "svgSize": {
+          "width": 79.53,
+          "height": 9.96
+        }
+      }
+    },
+    {
+      "id": "core-53-cancel",
+      "path": "tests/corpus/53-cancel.tex",
+      "sourceSha256": "7312424ddaa26607c5dc6a11fc78f7429eaa32f596c18e49a66cd8f7ed7e0903",
+      "documentSha256": "66f86791cf0b0ac541bbd1f30c18114e6a4bd3fa03849045bc8c72735e13c41a",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "The runtime deliberately excludes cancel.sty and LINE10, matching the shared core package support boundary. The complete TeX Live native result is recorded separately and does not require runtime/native agreement.",
+      "expect": {
+        "status": "tex-error",
+        "fallback": "none",
+        "firstError": "LaTeX Error: File `cancel.sty' not found.",
+        "firstErrorPattern": "File `cancel\\.sty' not found",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": []
+      },
+      "nativeReference": {
+        "mode": "reference-only",
+        "reason": "The complete TeX Live contains cancel.sty and LINE10. Its successful native result is a reference; the runtime deliberately excludes this package and these fonts, matching the shared core support boundary.",
+        "expect": {
+          "status": "ok",
+          "fallback": "none",
+          "warnings": [
+            {
+              "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+              "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+            },
+            {
+              "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+              "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+            },
+            {
+              "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+              "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+            }
+          ],
+          "limitations": [],
+          "pages": 1,
+          "fontFaces": [
+            "CMMI10",
+            "CMR10",
+            "LINE10"
+          ],
+          "svgSize": {
+            "width": 40.36,
+            "height": 9.06
+          }
+        }
+      }
+    },
+    {
+      "id": "core-54-algpseudocode",
+      "path": "tests/corpus/54-algpseudocode.tex",
+      "sourceSha256": "c7fd02cba897e16f04d8b79462d1fcaced980a6cd228473898ed5bfa180f409f",
+      "documentSha256": "a77cdd453a018b1c9379b8d56efb75dd4bb7347e94d96b8f0311ceb0245d2621",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR10",
+          "CMSY10",
+          "LMRoman10-Bold",
+          "LMRoman8-Regular"
+        ],
+        "svgSize": {
+          "width": 226.77,
+          "height": 66.36
+        }
+      }
+    },
+    {
+      "id": "core-55-algorithm-algpseudocode",
+      "path": "tests/corpus/55-algorithm-algpseudocode.tex",
+      "sourceSha256": "5fc32fdd28530851c2627ac66367acd7210eff2b774831bf171bac3ce2986d8c",
+      "documentSha256": "e1a950a40a119d577b5059dc2ff425d6d53b32ac24a1ee1bb87cce1911882b22",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{article}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR10",
+          "CMSY10",
+          "LMRoman10-Bold",
+          "LMRoman10-Regular",
+          "LMRoman8-Regular"
+        ],
+        "svgSize": {
+          "width": 612.0,
+          "height": 792.0
+        }
+      }
+    },
+    {
+      "id": "core-56-algorithm2e",
+      "path": "tests/corpus/56-algorithm2e.tex",
+      "sourceSha256": "936ea603912bee3868ee4e65958a0021dd072fd6d2e81690279476268149a388",
+      "documentSha256": "4850a5a2b57da22ab1b9883e1acb9ca1c72b74e66febf1e9e558bd5e5f6171d0",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR10",
+          "CMSY10",
+          "LMRoman10-Bold",
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 226.77,
+          "height": 88.66
+        }
+      }
+    },
+    {
+      "id": "core-60-unsupported-clickable",
+      "path": "tests/corpus/60-unsupported-clickable.tex",
+      "sourceSha256": "a73a19d67782aac66a1c0979c8cbf0be46af68bc0f173d61b519c7a3ed7bbe2d",
+      "documentSha256": "aaf6e0bc81594e41ab9b18e76b39d57b541e3a016b2144ea9001401b8473e0c1",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": [
+          "pgfplots"
+        ]
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source. The clickable library requires insdljs.sty, which is absent from the frozen installation.",
+      "expect": {
+        "status": "tex-error",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "firstError": "LaTeX Error: File `insdljs.sty' not found."
+      }
+    },
+    {
+      "id": "core-61-unsupported-graphdrawing",
+      "path": "tests/corpus/61-unsupported-graphdrawing.tex",
+      "sourceSha256": "89aeeebdae6149c4d846137a30e3a6d1b580951ba318b38602e3a70769ff63aa",
+      "documentSha256": "a6ac1f27116ff36deb826597492d57c24ee1eec2d34a1ae17146e54ae12d1d27",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source. TikZ graph drawing explicitly requires LuaTeX.",
+      "expect": {
+        "status": "tex-error",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "firstError": "Package pgf Error: You need to run LuaTeX to use the graph drawing library.",
+        "workerFirstError": "Package tikz Error: I did not find the tikz library 'graphdrawing'. I looked ",
+        "workerFirstErrorPattern": "!\\ Package\\ tikz\\ Error:\\ I\\ did\\ not\\ find\\ the\\ tikz\\ library\\ 'graphdrawing'\\.\\ I\\ looked\\ ",
+        "workerFirstErrorReason": "The full TeX Live exposes the LuaTeX-only library and fails its engine check. The published closure omits this library and reports the same missing-library error as the pdfTeX core."
+      }
+    },
+    {
+      "id": "core-62-unsupported-externalize",
+      "path": "tests/corpus/62-unsupported-externalize.tex",
+      "sourceSha256": "f367447c34619f1dec7f459444d0a57125e2aa924ef21b6b288d5313c4bb2814",
+      "documentSha256": "e1c0d3d10cca92841243e13d362915aae4a17558a4d7245ffb9539701b4a30dd",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source. Externalization requires a disabled external engine system call.",
+      "expect": {
+        "status": "tex-error",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "firstError": "Package tikz Error: Sorry, the system call 'xelatex -halt-on-error -interacti"
+      }
+    },
+    {
+      "id": "core-70-limit-ref",
+      "path": "tests/corpus/70-limit-ref.tex",
+      "sourceSha256": "1710c5b8f80911fea2517c09f69b1f04f543a1f00b269919e0cdb881be662a79",
+      "documentSha256": "2b49f0454d50cc8da95564c24027bc8972fe224432a05506bb96adf852c5087f",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{article}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "limitation",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^LaTeX\\ Warning:\\ Reference\\ `eq:x'\\ on\\ page\\ 1\\ undefined\\ on\\ input\\ line\\ [0-9]+\\.$",
+            "reason": "The unchanged source requires a second pass for its equation reference or named PGFPlots legend; the isolated one-pass runtime retains this limitation."
+          },
+          {
+            "pattern": "^LaTeX\\ Warning:\\ There\\ were\\ undefined\\ references\\.$",
+            "reason": "The unchanged source requires a second pass for its equation reference or named PGFPlots legend; the isolated one-pass runtime retains this limitation."
+          },
+          {
+            "pattern": "^LaTeX\\ Warning:\\ Label\\(s\\)\\ may\\ have\\ changed\\.\\ Rerun\\ to\\ get\\ cross\\-references\\ right\\.$",
+            "reason": "The unchanged source requires a second pass for its equation reference or named PGFPlots legend; the isolated one-pass runtime retains this limitation."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [
+          {
+            "reason": "The isolated one-pass runtime cannot resolve the retained cross-reference.",
+            "logPattern": "LaTeX Warning: There were undefined references\\."
+          },
+          {
+            "reason": "The retained label or named legend requests a second pass.",
+            "logPattern": "LaTeX Warning: Label\\(s\\) may have changed\\. Rerun to get cross-references right\\."
+          }
+        ],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR10",
+          "LMRoman10-Bold",
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 612.0,
+          "height": 792.0
+        }
+      }
+    },
+    {
+      "id": "core-71-limit-legend-ref",
+      "path": "tests/corpus/71-limit-legend-ref.tex",
+      "sourceSha256": "85a6370582b0e90d7ec2f40b2abee627a13b4d49e91d594a5bd25fb1fb830523",
+      "documentSha256": "8d1eadc405598dd1435f8a286b8e7dc145b59e23488423d3df709145dea04862",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": [
+          "pgfplots"
+        ]
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "limitation",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^LaTeX\\ Warning:\\ Reference\\ `shared'\\ on\\ page\\ 1\\ undefined\\ on\\ input\\ line\\ [0-9]+\\.$",
+            "reason": "The unchanged source requires a second pass for its equation reference or named PGFPlots legend; the isolated one-pass runtime retains this limitation."
+          },
+          {
+            "pattern": "^LaTeX\\ Warning:\\ There\\ were\\ undefined\\ references\\.$",
+            "reason": "The unchanged source requires a second pass for its equation reference or named PGFPlots legend; the isolated one-pass runtime retains this limitation."
+          },
+          {
+            "pattern": "^LaTeX\\ Warning:\\ Label\\(s\\)\\ may\\ have\\ changed\\.\\ Rerun\\ to\\ get\\ cross\\-references\\ right\\.$",
+            "reason": "The unchanged source requires a second pass for its equation reference or named PGFPlots legend; the isolated one-pass runtime retains this limitation."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [
+          {
+            "reason": "The isolated one-pass runtime cannot resolve the retained cross-reference.",
+            "logPattern": "LaTeX Warning: There were undefined references\\."
+          },
+          {
+            "reason": "The retained label or named legend requests a second pass.",
+            "logPattern": "LaTeX Warning: Label\\(s\\) may have changed\\. Rerun to get cross-references right\\."
+          }
+        ],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR10",
+          "LMRoman10-Bold"
+        ],
+        "svgSize": {
+          "width": 99.14,
+          "height": 56.65
+        }
+      }
+    },
+    {
+      "id": "core-72-limit-two-pages",
+      "path": "tests/corpus/72-limit-two-pages.tex",
+      "sourceSha256": "0e8ed1e68469dd0fb860bfb898f9c52182d1dc720332263df1fe53695b1dd270",
+      "documentSha256": "f3f66489678f6283f21f75227d8fe5a0201ce25ccc9c0c57dfe6a212a151252e",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{article}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "limitation",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [
+          {
+            "reason": "The original article deliberately produces two PDF pages; the SVG conversion covers its first page only.",
+            "pages": 2
+          }
+        ],
+        "pages": 2,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 612.0,
+          "height": 792.0
+        }
+      }
+    },
+    {
+      "id": "core-73-limit-t1-cmdh",
+      "path": "tests/corpus/73-limit-t1-cmdh.tex",
+      "sourceSha256": "c00e9621d8f963cf743a74ba05a626f7ee0c1bc4499b0b54bb6f88e11bb4ba82",
+      "documentSha256": "358f8435621573d591a7a8ca7e228ca2d0eb621f3cec20b0a8b3580046071e73",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "limitation",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^LaTeX\\ Font\\ Warning:\\ Font\\ shape\\ `TU/cmdh/m/n'\\ undefined$",
+            "reason": "XeTeX uses TU for this unchanged document; the undeclared TU/cmdh shape substitutes the recorded TU Latin Modern face in the full installation as well."
+          },
+          {
+            "pattern": "^LaTeX\\ Font\\ Warning:\\ Some\\ font\\ shapes\\ were\\ not\\ available,\\ defaults\\ substituted\\.$",
+            "reason": "XeTeX uses TU for this unchanged document; the undeclared TU/cmdh shape substitutes the recorded TU Latin Modern face in the full installation as well."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [
+          {
+            "reason": "TU/cmdh is undefined and the full frozen installation substitutes TU Latin Modern.",
+            "logPattern": "LaTeX Font Warning: Font shape `TU/cmdh/m/n' undefined"
+          }
+        ],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 44.96,
+          "height": 7.35
+        }
+      }
+    },
+    {
+      "id": "core-font-matrix-lm.generated",
+      "path": "tests/corpus/font-matrix-lm.generated.tex",
+      "sourceSha256": "b7dff2392698461ed58d1cb3f07c08a3d41234f1d453e5330ecf2970fd19ffd4",
+      "documentSha256": "6d37eba3c110938c81e62ee4a586127692d4b313181abb078e8b6ff825ff7f88",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMMathExtension10-Regular",
+          "LMMathItalic10-Bold",
+          "LMMathItalic10-Regular",
+          "LMMathItalic12-Regular",
+          "LMMathItalic5-Bold",
+          "LMMathItalic5-Regular",
+          "LMMathItalic6-Regular",
+          "LMMathItalic7-Bold",
+          "LMMathItalic7-Regular",
+          "LMMathItalic8-Regular",
+          "LMMathItalic9-Regular",
+          "LMMathSymbols10-Bold",
+          "LMMathSymbols10-Regular",
+          "LMMathSymbols5-Bold",
+          "LMMathSymbols5-Regular",
+          "LMMathSymbols6-Regular",
+          "LMMathSymbols7-Bold",
+          "LMMathSymbols7-Regular",
+          "LMMathSymbols8-Regular",
+          "LMMathSymbols9-Regular",
+          "LMMono10-Italic",
+          "LMMono10-Regular",
+          "LMMono12-Regular",
+          "LMMono8-Regular",
+          "LMMono9-Regular",
+          "LMMonoCaps10-Oblique",
+          "LMMonoCaps10-Regular",
+          "LMMonoLt10-Bold",
+          "LMMonoLt10-BoldOblique",
+          "LMMonoLt10-Oblique",
+          "LMMonoLt10-Regular",
+          "LMMonoLtCond10-Oblique",
+          "LMMonoLtCond10-Regular",
+          "LMMonoProp10-Oblique",
+          "LMMonoProp10-Regular",
+          "LMMonoPropLt10-Bold",
+          "LMMonoPropLt10-BoldOblique",
+          "LMMonoPropLt10-Oblique",
+          "LMMonoPropLt10-Regular",
+          "LMMonoSlant10-Regular",
+          "LMRoman10-Bold",
+          "LMRoman10-BoldItalic",
+          "LMRoman10-Italic",
+          "LMRoman10-Regular",
+          "LMRoman12-Bold",
+          "LMRoman12-Italic",
+          "LMRoman12-Regular",
+          "LMRoman17-Regular",
+          "LMRoman5-Bold",
+          "LMRoman5-Regular",
+          "LMRoman6-Bold",
+          "LMRoman6-Regular",
+          "LMRoman7-Bold",
+          "LMRoman7-Italic",
+          "LMRoman7-Regular",
+          "LMRoman8-Bold",
+          "LMRoman8-Italic",
+          "LMRoman8-Regular",
+          "LMRoman9-Bold",
+          "LMRoman9-Italic",
+          "LMRoman9-Regular",
+          "LMRomanCaps10-Oblique",
+          "LMRomanCaps10-Regular",
+          "LMRomanDemi10-Oblique",
+          "LMRomanDemi10-Regular",
+          "LMRomanDunh10-Oblique",
+          "LMRomanDunh10-Regular",
+          "LMRomanSlant10-Bold",
+          "LMRomanSlant10-Regular",
+          "LMRomanSlant12-Regular",
+          "LMRomanSlant17-Regular",
+          "LMRomanSlant8-Regular",
+          "LMRomanSlant9-Regular",
+          "LMRomanUnsl10-Regular",
+          "LMSans10-Bold",
+          "LMSans10-BoldOblique",
+          "LMSans10-Oblique",
+          "LMSans10-Regular",
+          "LMSans12-Oblique",
+          "LMSans12-Regular",
+          "LMSans17-Oblique",
+          "LMSans17-Regular",
+          "LMSans8-Oblique",
+          "LMSans8-Regular",
+          "LMSans9-Oblique",
+          "LMSans9-Regular",
+          "LMSansDemiCond10-Oblique",
+          "LMSansDemiCond10-Regular",
+          "LMSansQuot8-Bold",
+          "LMSansQuot8-BoldOblique",
+          "LMSansQuot8-Oblique",
+          "LMSansQuot8-Regular"
+        ],
+        "svgSize": {
+          "width": 150.02,
+          "height": 2899.49
+        }
+      }
+    },
+    {
+      "id": "core-font-matrix-nfss.generated",
+      "path": "tests/corpus/font-matrix-nfss.generated.tex",
+      "sourceSha256": "7a1415643691ba845b4cfb9d3a35b2caacc11b85690a38ecb05ab19ffb2227d6",
+      "documentSha256": "f158f5e1d93dba54bf9665edebb96ae80f3fff012a717fa475daf9c85d834fc1",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmr/(bx/(sc|scsl)|b/scsl)'",
+            "reason": "These three shapes have the same Latin Modern fallback as a complete TeX Live with lmodern: bold small caps and bold slanted small caps use the declared upright bold face."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <(?:5|7|8|9|10|12|14\\.4|17\\.28|20\\.74|24\\.88)> not available$",
+            "reason": "The pinned kernel already substitutes serif small caps for sans-serif small caps. The complete TeX Live produces this same warning at every tested size for these identical matrix cells; the declared target is retained in Latin Modern."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <(?:5|7|8|9|10|12|14\\.4|17\\.28|20\\.74|24\\.88)> not available$",
+            "reason": "The pinned kernel already substitutes serif small caps for sans-serif small caps. The complete TeX Live produces this same warning at every tested size for these identical matrix cells; the declared target is retained in Latin Modern."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <(?:5|7|8|9|10|12|14\\.4|17\\.28|20\\.74|24\\.88)> not available$",
+            "reason": "The pinned kernel already substitutes serif small caps for sans-serif small caps. The complete TeX Live produces this same warning at every tested size for these identical matrix cells; the declared target is retained in Latin Modern."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <(?:5|7|8|9|10|12|14\\.4|17\\.28|20\\.74|24\\.88)> not available$",
+            "reason": "The pinned kernel already substitutes serif small caps for sans-serif small caps. The complete TeX Live produces this same warning at every tested size for these identical matrix cells; the declared target is retained in Latin Modern."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <(?:5|7|8|9|10|12|14\\.4|17\\.28|20\\.74|24\\.88)> not available$",
+            "reason": "The pinned kernel already substitutes serif small caps for sans-serif small caps. The complete TeX Live produces this same warning at every tested size for these identical matrix cells; the declared target is retained in Latin Modern."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <(?:5|7|8|9|10|12|14\\.4|17\\.28|20\\.74|24\\.88)> not available$",
+            "reason": "The pinned kernel already substitutes serif small caps for sans-serif small caps. The complete TeX Live produces this same warning at every tested size for these identical matrix cells; the declared target is retained in Latin Modern."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <(?:5|7|8|9|10|12|14\\.4|17\\.28|20\\.74|24\\.88)> not available$",
+            "reason": "The pinned kernel already substitutes serif small caps for sans-serif small caps. The complete TeX Live produces this same warning at every tested size for these identical matrix cells; the declared target is retained in Latin Modern."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <(?:5|7|8|9|10|12|14\\.4|17\\.28|20\\.74|24\\.88)> not available$",
+            "reason": "The pinned kernel already substitutes serif small caps for sans-serif small caps. The complete TeX Live produces this same warning at every tested size for these identical matrix cells; the declared target is retained in Latin Modern."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <(?:5|7|8|9|10|12|14\\.4|17\\.28|20\\.74|24\\.88)> not available$",
+            "reason": "The pinned kernel already substitutes serif small caps for sans-serif small caps. The complete TeX Live produces this same warning at every tested size for these identical matrix cells; the declared target is retained in Latin Modern."
+          },
+          {
+            "pattern": "^LaTeX Font Warning: Font shape `T1/cmss/m/sc' in size <(?:5|7|8|9|10|12|14\\.4|17\\.28|20\\.74|24\\.88)> not available$",
+            "reason": "The pinned kernel already substitutes serif small caps for sans-serif small caps. The complete TeX Live produces this same warning at every tested size for these identical matrix cells; the declared target is retained in Latin Modern."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMMono10-Italic",
+          "LMMono10-Regular",
+          "LMMono12-Regular",
+          "LMMono8-Regular",
+          "LMMono9-Regular",
+          "LMMonoCaps10-Regular",
+          "LMMonoSlant10-Regular",
+          "LMRoman10-Bold",
+          "LMRoman10-BoldItalic",
+          "LMRoman10-Italic",
+          "LMRoman10-Regular",
+          "LMRoman12-Bold",
+          "LMRoman12-Italic",
+          "LMRoman12-Regular",
+          "LMRoman17-Regular",
+          "LMRoman5-Bold",
+          "LMRoman5-Regular",
+          "LMRoman7-Bold",
+          "LMRoman7-Italic",
+          "LMRoman7-Regular",
+          "LMRoman8-Bold",
+          "LMRoman8-Italic",
+          "LMRoman8-Regular",
+          "LMRoman9-Bold",
+          "LMRoman9-Italic",
+          "LMRoman9-Regular",
+          "LMRomanCaps10-Oblique",
+          "LMRomanCaps10-Regular",
+          "LMRomanDemi10-Regular",
+          "LMRomanSlant10-Bold",
+          "LMRomanSlant10-Regular",
+          "LMRomanSlant12-Regular",
+          "LMRomanSlant17-Regular",
+          "LMRomanSlant8-Regular",
+          "LMRomanSlant9-Regular",
+          "LMRomanUnsl10-Regular",
+          "LMSans10-Bold",
+          "LMSans10-BoldOblique",
+          "LMSans10-Oblique",
+          "LMSans10-Regular",
+          "LMSans12-Oblique",
+          "LMSans12-Regular",
+          "LMSans17-Oblique",
+          "LMSans17-Regular",
+          "LMSans8-Oblique",
+          "LMSans8-Regular",
+          "LMSans9-Oblique",
+          "LMSans9-Regular",
+          "LMSansDemiCond10-Regular"
+        ],
+        "svgSize": {
+          "width": 14.25,
+          "height": 6305.26
+        }
+      }
+    },
+    {
+      "id": "core-font-matrix-palatino.generated",
+      "path": "tests/corpus/font-matrix-palatino.generated.tex",
+      "sourceSha256": "87705a1e4f3aec5aa61775b83deb3377b18027a0cf853b0c676eee8d39c0a6a7",
+      "documentSha256": "81a5dfc848d0f396f729b5bdeb9eb702555717714a51b0752510a51f1cda9575",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMBSY10",
+          "CMEX10",
+          "CMR10",
+          "CMSY10",
+          "LMRoman10-Bold",
+          "LMRoman10-BoldItalic",
+          "LMRoman10-Italic",
+          "LMRoman12-Bold",
+          "LMRoman12-Italic",
+          "LMRoman5-Bold",
+          "LMRoman7-Bold",
+          "LMRoman7-Italic",
+          "LMRoman8-Bold",
+          "LMRoman8-Italic",
+          "LMRoman9-Bold",
+          "LMRoman9-Italic",
+          "LMRomanCaps10-Regular",
+          "LMRomanSlant10-Regular",
+          "LMRomanSlant12-Regular",
+          "LMRomanSlant8-Regular",
+          "LMRomanSlant9-Regular",
+          "PazoMath",
+          "PazoMath-Italic",
+          "PazoMathBlackboardBold",
+          "URWPalladioL-BoldItal",
+          "URWPalladioL-Ital",
+          "URWPalladioL-Roma"
+        ],
+        "svgSize": {
+          "width": 866.77,
+          "height": 105.66
+        }
+      }
+    },
+    {
+      "id": "core-font-matrix.generated",
+      "path": "tests/corpus/font-matrix.generated.tex",
+      "sourceSha256": "4c12bb0f7f39ca6fd5790059d235448282c2bd73fae5f75a1f4cfbf745eaa433",
+      "documentSha256": "bbe38c28623397a265f257e350ad21f28e023506f38dda6fbc601dae61392024",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^Package\\ eufrak\\ Warning:\\ The\\ eufrak\\ package\\ is\\ redundant\\ if\\ the\\ amsfonts\\ package$",
+            "reason": "The unchanged matrix loads both eufrak and amsfonts; the frozen eufrak package emits the same redundancy advice."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMB10",
+          "CMBSY10",
+          "CMBSY5",
+          "CMBSY6",
+          "CMBSY7",
+          "CMBSY8",
+          "CMBSY9",
+          "CMBX10",
+          "CMBX12",
+          "CMBX5",
+          "CMBX6",
+          "CMBX7",
+          "CMBX8",
+          "CMBX9",
+          "CMBXSL10",
+          "CMBXTI10",
+          "CMCSC10",
+          "CMCSC8",
+          "CMCSC9",
+          "CMDUNH10",
+          "CMEX10",
+          "CMEX7",
+          "CMEX8",
+          "CMEX9",
+          "CMFF10",
+          "CMFI10",
+          "CMFIB8",
+          "CMINCH",
+          "CMITT10",
+          "CMMI10",
+          "CMMI12",
+          "CMMI5",
+          "CMMI6",
+          "CMMI7",
+          "CMMI8",
+          "CMMI9",
+          "CMMIB10",
+          "CMMIB5",
+          "CMMIB6",
+          "CMMIB7",
+          "CMMIB8",
+          "CMMIB9",
+          "CMR10",
+          "CMR12",
+          "CMR17",
+          "CMR5",
+          "CMR6",
+          "CMR7",
+          "CMR8",
+          "CMR9",
+          "CMSL10",
+          "CMSL12",
+          "CMSL8",
+          "CMSL9",
+          "CMSLTT10",
+          "CMSS10",
+          "CMSS12",
+          "CMSS17",
+          "CMSS8",
+          "CMSS9",
+          "CMSSBX10",
+          "CMSSDC10",
+          "CMSSI10",
+          "CMSSI12",
+          "CMSSI17",
+          "CMSSI8",
+          "CMSSI9",
+          "CMSSQ8",
+          "CMSSQI8",
+          "CMSY10",
+          "CMSY5",
+          "CMSY6",
+          "CMSY7",
+          "CMSY8",
+          "CMSY9",
+          "CMTCSC10",
+          "CMTEX10",
+          "CMTEX8",
+          "CMTEX9",
+          "CMTI10",
+          "CMTI12",
+          "CMTI7",
+          "CMTI8",
+          "CMTI9",
+          "CMTT10",
+          "CMTT12",
+          "CMTT8",
+          "CMTT9",
+          "CMU10",
+          "CMVTT10",
+          "EUEX10",
+          "EUEX7",
+          "EUEX8",
+          "EUEX9",
+          "EUFB10",
+          "EUFB5",
+          "EUFB7",
+          "EUFM10",
+          "EUFM5",
+          "EUFM7",
+          "EURB10",
+          "EURB5",
+          "EURB7",
+          "EURM10",
+          "EURM5",
+          "EURM7",
+          "EUSB10",
+          "EUSB5",
+          "EUSB7",
+          "EUSM10",
+          "EUSM5",
+          "EUSM7",
+          "LMMono10-Regular",
+          "LMMono12-Regular",
+          "LMMono8-Regular",
+          "LMMono9-Regular",
+          "LMRoman10-Italic",
+          "LMRoman10-Regular",
+          "LMRoman12-Italic",
+          "LMRoman12-Regular",
+          "LMRoman5-Regular",
+          "LMRoman7-Italic",
+          "LMRoman7-Regular",
+          "LMRoman8-Italic",
+          "LMRoman8-Regular",
+          "LMRoman9-Italic",
+          "LMRoman9-Regular",
+          "LMRomanDemi10-Regular",
+          "LMSans10-Regular",
+          "LMSans12-Regular",
+          "LMSans8-Regular",
+          "LMSans9-Regular",
+          "MSAM10",
+          "MSAM5",
+          "MSAM6",
+          "MSAM7",
+          "MSAM8",
+          "MSAM9",
+          "MSBM10",
+          "MSBM5",
+          "MSBM6",
+          "MSBM7",
+          "MSBM8",
+          "MSBM9",
+          "PazoMath",
+          "PazoMath-Bold",
+          "PazoMath-BoldItalic",
+          "PazoMath-Italic",
+          "PazoMathBlackboardBold",
+          "StandardSymL",
+          "TeXPalladioL-BoldItalicOsF",
+          "TeXPalladioL-BoldOsF",
+          "TeXPalladioL-ItalicOsF",
+          "TeXPalladioL-SC",
+          "URWPalladioL-Bold",
+          "URWPalladioL-BoldItal",
+          "URWPalladioL-Ital",
+          "URWPalladioL-Roma",
+          "rsfs10",
+          "rsfs5",
+          "rsfs7"
+        ],
+        "svgSize": {
+          "width": 262.72,
+          "height": 3175.28
+        }
+      }
+    },
+    {
+      "id": "core-01-baseline",
+      "path": "tests/spike-corpus/01-baseline.tex",
+      "sourceSha256": "81e19f948e78ff5956032e168fd7d6ce00f19a7a2eea557d6c91ced1aad3d5e5",
+      "documentSha256": "cb40ca9361546c281cc5c9bea4d918f61436de13f9edab74891a1154f43ffdb3",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 70.6,
+          "height": 28.37
+        }
+      }
+    },
+    {
+      "id": "core-02-arrows-meta",
+      "path": "tests/spike-corpus/02-arrows-meta.tex",
+      "sourceSha256": "e835ae0b3124c28347f93b4c714b72127f3200f200f24827f6e552a13104aa60",
+      "documentSha256": "7509a0989ae2b60ef21fb9cef6487b820714cf3e0b7de4ebed53961f76b3efd8",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [],
+        "svgSize": {
+          "width": 57.09,
+          "height": 33.24
+        }
+      }
+    },
+    {
+      "id": "core-03-positioning",
+      "path": "tests/spike-corpus/03-positioning.tex",
+      "sourceSha256": "b01a9aa4235f028c54964eb473fecc00ca5bd1d9c815b7134595482fbc3534db",
+      "documentSha256": "75e332cbb286f8794e51cbf3b9a84ad0633c5a28c666ec7406543f66284702d8",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 84.96,
+          "height": 56.24
+        }
+      }
+    },
+    {
+      "id": "core-04-calc",
+      "path": "tests/spike-corpus/04-calc.tex",
+      "sourceSha256": "f51cd568c5c124340b165738434677eb712ddb20b23f0c287bd0d182d4327be5",
+      "documentSha256": "3ce0b6e46c65a825b689325ef5ad008a349afd90243849a574350ff432dac64b",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 98.94,
+          "height": 58.11
+        }
+      }
+    },
+    {
+      "id": "core-05-patterns",
+      "path": "tests/spike-corpus/05-patterns.tex",
+      "sourceSha256": "e3db3f78ea45685746fe4c0f82c72bc19771535e406d840d78133e580e951c1e",
+      "documentSha256": "4e3a205f3ee020f49d09ee06233c4d119780911af21e18f49470153bf7cb665c",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [],
+        "svgSize": {
+          "width": 113.78,
+          "height": 71.26
+        }
+      }
+    },
+    {
+      "id": "core-06-shapes-geometric",
+      "path": "tests/spike-corpus/06-shapes-geometric.tex",
+      "sourceSha256": "ad5a4b87d5d1e17e305238c8d12a0f204430b4ec0fcd96267b7d8d8d446a32c6",
+      "documentSha256": "e01f69a62705450efaab6d4b841acf2ef2f5fab11ddc2d9ce7d6c8b2fd14277e",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 302.57,
+          "height": 58.19
+        }
+      }
+    },
+    {
+      "id": "core-07-decorations-pathmorphing",
+      "path": "tests/spike-corpus/07-decorations-pathmorphing.tex",
+      "sourceSha256": "e71863b36ccbbd58ba66bc81b4845ee6935050146ccdaba7d3d7daba4c99e7a5",
+      "documentSha256": "2087b5d1ce17bd8739357e788760073a553fa7327f9fa41fb2583f8c969b8b9d",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [],
+        "svgSize": {
+          "width": 85.44,
+          "height": 62.07
+        }
+      }
+    },
+    {
+      "id": "core-08-matrix",
+      "path": "tests/spike-corpus/08-matrix.tex",
+      "sourceSha256": "e7c4541edf019e27c0b790e7e5b0e1780670135f5f3f20255ecea604aaf645aa",
+      "documentSha256": "ffe98a2dc0e19725d00613ca0f7294cf8900e5bbd8bcd72d082ba8714bc60264",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10"
+        ],
+        "svgSize": {
+          "width": 57.6,
+          "height": 59.12
+        }
+      }
+    },
+    {
+      "id": "core-09-amsmath",
+      "path": "tests/spike-corpus/09-amsmath.tex",
+      "sourceSha256": "25b84375af087288d6f2fa163ce7ccbc3ed1e083ac33bd4d14c6985862eb2718",
+      "documentSha256": "2ce5c90f870c44ff39ef1e143c554e4210c5aa1bede422ccb51ded5a2e80f573",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMEX10",
+          "CMMI10",
+          "CMMI7",
+          "CMR10",
+          "CMR5",
+          "CMR7",
+          "CMSY10",
+          "MSAM10",
+          "MSBM10"
+        ],
+        "svgSize": {
+          "width": 67.13,
+          "height": 73.13
+        }
+      }
+    },
+    {
+      "id": "core-10-pgfplots",
+      "path": "tests/spike-corpus/10-pgfplots.tex",
+      "sourceSha256": "e6abe127fa72ab577eb0da13264c6d8a63296d399ebaacead6dbe0190ab64ede",
+      "documentSha256": "51403cc7f167bd4780c43c7c5d4d401bee26c0dd14939e1d550e21b7cf69815c",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMMI10",
+          "CMR10",
+          "CMSY10"
+        ],
+        "svgSize": {
+          "width": 209.76,
+          "height": 168.12
+        }
+      }
+    },
+    {
+      "id": "core-11-mathpazo",
+      "path": "tests/spike-corpus/11-mathpazo.tex",
+      "sourceSha256": "461260e4d28af0111d296cb9cb445ac2adda7d00c885d5dcf6cbfd5b8044b0f9",
+      "documentSha256": "5a8691a856de5c12294dfa606bf62e5daf9ae955bf206fe484978fa1abdf9264",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMR10",
+          "LMRoman10-Bold",
+          "LMRoman10-Italic",
+          "LMRoman10-Regular",
+          "PazoMath-Italic",
+          "URWPalladioL-Ital"
+        ],
+        "svgSize": {
+          "width": 193.67,
+          "height": 43.83
+        }
+      }
+    },
+    {
+      "id": "core-12-xcolor",
+      "path": "tests/spike-corpus/12-xcolor.tex",
+      "sourceSha256": "0778c0a0a95f96a2d7ce3184a244f7e693d67bcd0c99925e0af457abc9481728",
+      "documentSha256": "6b7f47877a5d9a7208bc3310f5ced8d30527f22c9c699bfe553f5105b00d8b0b",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "LMRoman10-Regular"
+        ],
+        "svgSize": {
+          "width": 113.78,
+          "height": 49.55
+        }
+      }
+    },
+    {
+      "id": "core-13-foreach",
+      "path": "tests/spike-corpus/13-foreach.tex",
+      "sourceSha256": "b7f7b8427e799649f4695b9ef31ca0bdfe3327f1823236813b3f7ff925b68284",
+      "documentSha256": "06c09ee8029fc0fc25431667b620afa3332da9fdba0303f500ba5e8ea6c17d78",
+      "wrapper": {
+        "kind": "preserve-class-and-body",
+        "documentDeclaration": "\\documentclass{standalone}",
+        "packages": []
+      },
+      "basis": "XeTeX full-tree session with the shared font redirect; frozen TeX Live comparison checks the same wrapped source.",
+      "expect": {
+        "status": "ok",
+        "fallback": "none",
+        "warnings": [
+          {
+            "pattern": "^Package\\ shellesc\\ Warning:\\ Shell\\ escape\\ disabled\\ on\\ input\\ line\\ 73\\.$",
+            "reason": "The frozen shellesc package reports the required no-shell-escape setting in both native and WASM runs."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:3:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFLOCAL\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          },
+          {
+            "pattern": "^warning:\\ /texkit/texmf\\.cnf:4:\\ \\(kpathsea\\)\\ No\\ cnf\\ value\\ on\\ line:\\ TEXMFHOME\\ =\\.$",
+            "reason": "The isolated runtime intentionally leaves these local TeX tree settings empty; the frozen kpathsea reports the empty assignment."
+          }
+        ],
+        "limitations": [],
+        "pages": 1,
+        "fontFaces": [
+          "CMR10"
+        ],
+        "svgSize": {
+          "width": 134.93,
+          "height": 96.01
+        }
+      }
+    }
+  ],
+  "runtimeExcludedPaths": [
+    "fonts/tfm/public/latex-fonts/line10.tfm",
+    "fonts/type1/public/amsfonts/latxfont/line10.pfb",
+    "tex/latex/cancel/cancel.sty"
+  ]
+}

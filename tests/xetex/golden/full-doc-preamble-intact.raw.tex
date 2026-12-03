@@ -1,0 +1,5 @@
+\documentclass{standalone}
+\newcommand\MyFont{Noto Sans CJK JP}\newcommand\MyFontOptions{no-math}\usepackage[\MyFontOptions]{fontspec}\makeatletter\newcommand\my@marker{OK}\makeatother\ExplSyntaxOn\tl_new:N\l_texkit_probe_tl\ExplSyntaxOff\iffalse\usepackage{xeCJK}\fi\setCJKmainfont{\MyFont}
+\begin{document}
+\tikz\node{中};
+\end{document}

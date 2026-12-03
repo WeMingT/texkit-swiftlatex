@@ -1,0 +1,11 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\newcommand\MyFont{Noto Sans CJK JP}\newcommand\MyFontOptions{no-math}\usepackage[\MyFontOptions]{fontspec}\makeatletter\newcommand\my@marker{OK}\makeatother\ExplSyntaxOn\tl_new:N\l_texkit_probe_tl\ExplSyntaxOff\iffalse\usepackage{xeCJK}\fi\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}\setCJKmainfont{\MyFont}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}}
+\tracinglostchars=3
+\begin{document}
+\tikz\node{中};
+\end{document}

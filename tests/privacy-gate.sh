@@ -3,6 +3,8 @@
 # Usage: bash tests/privacy-gate.sh [--tree TREE_OID [--expected-closure-lines N]]
 # No arguments: inspect tracked worktree files, including local edits.
 # --tree: inspect exactly the supplied tree's blobs, never the worktree/index.
+# PRIVACY_GATE_PATTERN, when set, adds a regular expression for vocabulary
+# that must not publish; the caller supplies it, so this script never names it.
 # Requires Git and Python 3; no additional repository helpers are needed.
 set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
@@ -95,7 +97,9 @@ SCANS = (
         rb"ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|"
         rb"xox[bpso]-|BEGIN [A-Z ]*PRIVATE KEY")),
 )
-CJK = re.compile("[\u4e00-\u9fff]")
+CJK = re.compile("[\u3400-\u4dbf\u4e00-\u9fff\u3040-\u30ff"
+                 "\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]")
+TEST_DATA_PATHS = (b"tests/xetex/golden/",)
 IGNORE = re.compile(rb"AGENTS\.md|CLAUDE|\.omp|\.superpowers|\.agents|skills-lock|\.claude")
 CURRENT_CLOSURE_LINES = 765
 
@@ -108,7 +112,19 @@ def private_path(path):
                    for index in range(len(parts) - 1)))
 
 
-def audit(tree, expected_closure_lines):
+def supplied_scans():
+    pattern = os.environ.get("PRIVACY_GATE_PATTERN")
+    if pattern is None:
+        return ()
+    if not pattern:
+        raise AuditError("PRIVACY_GATE_PATTERN must not be empty")
+    try:
+        return (("supplied vocabulary", re.compile(pattern.encode("utf-8"))),)
+    except re.error as error:
+        raise AuditError("PRIVACY_GATE_PATTERN is not a valid pattern: " + str(error))
+
+
+def audit(tree, expected_closure_lines, scans):
     failed = False
     closure_seen = False
 
@@ -161,7 +177,7 @@ def audit(tree, expected_closure_lines):
             if any(match.group() not in (b"/home/web_user", b"/home/gboyd")
                    for match in HOME.finditer(line)):
                 violation("home-directory path shapes", path, number, line)
-            for label, pattern in SCANS:
+            for label, pattern in scans:
                 if pattern.search(line):
                     violation(label, path, number, line)
             for match in DRIVE.finditer(line):
@@ -171,7 +187,8 @@ def audit(tree, expected_closure_lines):
                 if not allowed:
                     violation("windows drive-letter shapes", path, number, line)
                     break
-            if CJK.search(line.decode("utf-8", "surrogateescape")):
+            if (not path.startswith(TEST_DATA_PATHS) and
+                    CJK.search(line.decode("utf-8", "surrogateescape"))):
                 violation("CJK characters in tracked text (English-only policy)",
                           path, number, line)
 
@@ -204,7 +221,7 @@ def main():
             expected_closure_lines = int(args[3])
             if expected_closure_lines <= 0:
                 raise AuditError("--expected-closure-lines requires a positive integer")
-    return audit(tree, expected_closure_lines)
+    return audit(tree, expected_closure_lines, SCANS + supplied_scans())
 
 
 try:

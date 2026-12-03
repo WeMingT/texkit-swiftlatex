@@ -1,0 +1,6 @@
+\documentclass{standalone}
+\let\Saved% note
+X\setCJKmainfont{Noto Sans CJK JP}
+\begin{document}
+\ifx\Saved X\typeout{SAVED-X=YES}\else\typeout{SAVED-X=NO}\fi\tikz\node{中};
+\end{document}

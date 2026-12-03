@@ -1,0 +1,11 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\usepackage{pgfplots,siunitx,bm}\pgfplotsset{compat=1.18}
+\IfPackageLoadedTF{xeCJK}{}{\usepackage{xeCJK}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKrmdefault}{\setCJKmainfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKsfdefault}{\setCJKsansfont{Noto Sans CJK SC}}
+\csname xeCJK_family_if_exist:eF\endcsname{\CJKttdefault}{\setCJKmonofont{Noto Sans CJK SC}}
+\tracinglostchars=3
+\begin{document}
+\begin{tikzpicture}\begin{axis}[xlabel={横轴 $\bm{x}$},ylabel={纵轴 \si{\metre}},width=5cm,height=4cm]\addplot coordinates{(0,0)(1,1)(2,4)};\end{axis}\end{tikzpicture}
+\end{document}

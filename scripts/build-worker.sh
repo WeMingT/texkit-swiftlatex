@@ -65,10 +65,11 @@ COMMON_CFLAGS=(-O3 -sUSE_ZLIB=1 -sUSE_LIBPNG=1
   -DWEBASSEMBLY_BUILD)
 
 stage_patch() {
-  if git -C "$SRC" apply --check --reverse "$PATCH" >/dev/null 2>&1; then
+  # After ownership recovery, rootful root no longer owns this checkout; trust only this path.
+  if git -c "safe.directory=$SRC" -C "$SRC" apply --check --reverse "$PATCH" >/dev/null 2>&1; then
     echo "[patch] already applied"
-  elif git -C "$SRC" apply --check "$PATCH" >/dev/null 2>&1; then
-    git -C "$SRC" apply "$PATCH"
+  elif git -c "safe.directory=$SRC" -C "$SRC" apply --check "$PATCH" >/dev/null 2>&1; then
+    git -c "safe.directory=$SRC" -C "$SRC" apply "$PATCH"
     echo "[patch] applied $PATCH"
   else
     echo "ERROR: $PATCH is neither applicable nor already applied — src/swiftlatex is not at the pinned clean state" >&2

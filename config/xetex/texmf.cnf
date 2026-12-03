@@ -1,0 +1,19 @@
+TEXMFROOT = /texlive
+TEXMFDIST = /texlive/texmf-dist
+TEXMFLOCAL =
+TEXMFHOME =
+TEXMFSYSVAR = /tmp/texmf-var
+TEXMFVAR = /tmp/texmf-var
+TEXMFSYSCONFIG = /tmp/texmf-config
+TEXMFCONFIG = /tmp/texmf-config
+TEXMF = {$TEXMFDIST}
+TEXFORMATS = /texkit
+OPENTYPEFONTS = .;/texkit-fonts//;$TEXMF/fonts/opentype//
+TTFONTS = .;/texkit-fonts//;$TEXMF/fonts/truetype//
+shell_escape = f
+openout_any = p
+% Bound the format tables and add token space after loading the format.
+% The TeX Live installation defaults reserve too much linear memory.
+main_memory = 500000
+extra_mem_top = 1500000
+font_mem_size = 2000000

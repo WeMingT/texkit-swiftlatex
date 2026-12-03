@@ -402,3 +402,134 @@ above, separately from the source-file tarball. The remaining components
 (MIT/LGPL-2.1/FTL/zlib/IJG) are permissive or
 file-level licenses, fulfilled by notice retention via the public source
 tree/repository, with no further copyleft effect.
+
+## CJK add-on assets (cjk-v1)
+
+The add-on contains eight assets, built from the source and image pins in
+`toolchain.lock.json`:
+
+| Asset | Content |
+| --- | --- |
+| `xetex.worker.js` | XeTeX worker protocol, runtime loader and reset support |
+| `xetex.wasm` | XeTeX, xdvipdfmx and their statically linked dependencies |
+| `xelatex.fmt.gz` | LaTeX2e format from the frozen TeX Live 2025 tree, with the text font redirect and no package or library preload |
+| `texfiles-xetex.tar.gz` | Unmodified runtime files supplementing the engine-v2 closure, plus the core path table |
+| `fonts-zh-hans.tar.gz` | Noto Sans CJK SC Regular and Bold subsets, with OFL text |
+| `fonts-zh-hant.tar.gz` | Noto Sans CJK TC Regular and Bold subsets, with OFL text |
+| `fonts-ja.tar.gz` | Noto Sans CJK JP Regular and Bold subsets, with OFL text |
+| `fonts-ko.tar.gz` | Noto Sans CJK KR Regular and Bold subsets, with OFL text |
+
+### Linked components
+
+The TeX Live engine source is commit
+`143f1723353b20202645f241db429b080a8adcdf`. The complete source pins, build
+flags and carried patches are available in this repository for source and
+relinking obligations; upstream copyright and license texts remain in the
+source trees obtained by `scripts/fetch-sources.sh`.
+
+| Component | License route and obligations |
+| --- | --- |
+| XeTeX | MIT; retain Jonathan Kew and contributor notices (`texk/web2c/xetexdir/COPYING`) |
+| xdvipdfmx | GPL-2.0-or-later, choosing GPL-3.0; GPLv3 section 13 permits combination with AGPL-3.0; retain the dvipdfm-x contributor notices |
+| kpathsea | LGPL-2.1-or-later; provide corresponding source and reproducible relinking inputs |
+| HarfBuzz | Old MIT; retain copyright and disclaimer |
+| Graphite2 | LGPL-2.1-or-later option; provide source and relinking inputs |
+| TECkit | LGPL-2.1-or-later option; provide source and relinking inputs |
+| ICU | Unicode-3.0 and the retained compatible MIT, BSD and public-domain notices; dictionary resources are excluded from the trimmed data |
+| FreeType | FreeType License (FTL) option; retain the FreeType Project copyright, license and disclaimer |
+| libpng | libpng-2.0; retain license and copyright |
+| zlib | Zlib; retain license and copyright |
+| fontconfig | MIT / Old MIT / public-domain and Unicode notices, retained in source |
+| expat 2.5.0 | MIT; retain copyright and disclaimer |
+| BusyTeX and Siglum | MIT, as declared by Siglum; credit the BusyTeX contributors and SiglumProject. The adapted harness and wrapper originate at `SiglumProject/busytex` commit `fbaaee98ef8f2d3717a1b01ca4cea222fc33a82f`. |
+
+libpaper is excluded from both the build and the link because its
+GPL-2.0-only code cannot take the GPLv3/AGPL combination route. dvipdfm-x
+uses its own paper-size table instead; the portability patch is published
+under `patches/xetex/`.
+
+pplib is compiled for upstream build prerequisites but excluded from the
+WebAssembly link because its upstream sources have no explicit license
+declaration. PDF images are unavailable
+through `\XeTeXpdffile`; the portability patch retains the normal
+"Unable to load picture or PDF file" error for that primitive.
+
+### Fonts and unmodified runtime files
+
+Noto Sans CJK Sans2.004 is copyright 2014-2021 Adobe and distributed under
+SIL OFL-1.1. Each language archive includes the pinned OFL text. The source
+license header and all eight source fonts' copyright records declare no
+Reserved Font Names; subset generation checks the declarations and resulting
+name records. The font files remain OFL-1.1, including the subsets.
+
+`closure/xetex-licenses.tsv` records all 204 incremental paths with their
+TeX Live package and catalogue license, using exact path/content overrides
+for four runtime-data files whose package metadata is incomplete. Package
+labels do not override the more specific in-file licenses listed below.
+The runtime tar is a mere aggregation of unmodified files read by the
+program at runtime, not a derivative combination with the engine wasm.
+Copyright and license notices are retained; none of these runtime files is
+modified to satisfy a license requirement.
+
+| Family or file | License and retained attribution |
+| --- | --- |
+| CJK, six macro files | GPL-2.0-or-later; Werner Lemberg; original notices retained |
+| pgfplots, two converter definitions | GPL-3.0-or-later; Christian Feuersanger; original notices retained |
+| pgf, two backend definitions | LPPL-1.3c option of the package's dual license, as for the core closure |
+| `glyphlist.txt` | Apache-2.0; Adobe Systems Incorporated, Adobe Glyph List; explicit file header retained |
+| `texglyphlist.txt` | GPL-2.0-only; Eddie Kohler, LCDF Typetools; identical to the pinned source data, whose README explicitly specifies GPL v2 only |
+| `pdfglyphlist.txt` | GPL-2.0-only, the conservative reading of the accompanying dvipdfm-x COPYING; identical to the pinned `data/pdfglyphlist.txt`, which has no separate file-level declaration; credit the dvipdfm-x contributors and the Adobe Glyph List/PDF reference data |
+| `kanjix.map` | updmap-generated aggregation of font-map fragments; installation bytes are pinned, not attributed to a fictitious package |
+| `dvipdfmx.cfg` | Public domain according to its file header |
+| `ckx.map` | GPL package classification, dvipdfm-x; unmodified font mapping data, without the referenced font programs |
+| `texfonts.map` (fontname), `texmf.cnf` (kpathsea) | Public domain according to the individual file headers |
+| Latin Modern, 36 incremental OTF files; Latin Modern Math, one OTF | GUST Font License 1.0 (LPPL-1.3c-or-later); Boguslaw Jackowski, Janusz M. Nowacki, Piotr Strzelczyk and Piotr Pianowski, on behalf of TeX users groups; font copyright records retained |
+| enumitem | MIT; Javier Bezos; full license retained in `enumitem.sty` |
+| ulem | Donald Arseneau's permissive terms: distribution and modification allowed while retaining the copyright notice |
+| threeparttable | Donald Arseneau's permissive terms: distribution and modification allowed; modified versions must indicate their changes; this copy is unmodified |
+| `tex-text.tec` | X11/MIT package classification, XeTeX; unmodified TeX input mapping data |
+
+The generated `pdftex.map` projects the pinned installed font-map source
+according to `config/xetex/map-options.json`. Its 403 records in 23,817 bytes
+match the engine-v2 core map byte for byte, so the core supplies it.
+The core also supplies `lmodern.sty`, which retains its GUST Font License.
+
+The GPL-2.0-only glyph lists are distributed verbatim
+as runtime data in this aggregation, with attribution above. They are not
+compiled into wasm or the format. GPL v2 text:
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html.
+The GUST Font License is available at
+https://tug.org/fonts/licenses/GUST-FONT-LICENSE.txt.
+
+The BSD runtime files retain the above attributions. The associated project
+license notices identify the following copyright holders:
+
+- Copyright (c) 2011--2026 The LuaTeX-ja project. All rights reserved.
+- Copyright (c) 2010 ASCII MEDIA WORKS. All rights reserved.
+- Copyright (c) 2016-2023 Japanese TeX Development Community. All rights reserved.
+- Copyright (c) 2016 Takuji Tanaka. All rights reserved.
+- Copyright (c) 2016-2023 Hironobu Yamashita. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice,
+  this list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from this
+  software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
